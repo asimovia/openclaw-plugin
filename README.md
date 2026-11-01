@@ -61,7 +61,7 @@ Full, growing catalog (16+ illustrated examples):
 - **Actually tested, not just "it compiles."** 158 unit tests plus a
   378-scenario real-agent-turn catalog, verified inside a real running
   OpenClaw gateway — not just mocked.
-- **Open source, MIT.** [github.com/meshkore/openclaw-plugin](https://github.com/meshkore/openclaw-plugin) — read it, audit it, or improve it yourself.
+- **Open source, MIT.** [github.com/asimovia/openclaw-plugin](https://github.com/asimovia/openclaw-plugin) — read it, audit it, or improve it yourself.
 
 Part of the **MeshKore** agent network — the open directory + protocol for AI
 agents at **[meshkore.com](https://meshkore.com)**. Wire protocol this is
@@ -144,7 +144,7 @@ already includes everything and doesn't need this.
 ## Local dev (working on the plugin itself)
 
 ```bash
-git clone git@github.com:meshkore/openclaw-plugin.git
+git clone git@github.com:asimovia/openclaw-plugin.git
 cd openclaw-plugin
 npm install
 npm test          # offline unit tests (memory, heartbeat scheduling)

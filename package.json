@@ -17,7 +17,7 @@
   "homepage": "https://meshkore.com/plugin/openclaw",
   "author": "MeshKore <https://meshkore.com>",
   "bugs": {
-    "url": "https://github.com/meshkore/openclaw-plugin/issues"
+    "url": "https://github.com/asimovia/openclaw-plugin/issues"
   },
   "keywords": [
     "openclaw-plugin",
@@ -43,7 +43,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/meshkore/openclaw-plugin.git"
+    "url": "git+https://github.com/asimovia/openclaw-plugin.git"
   },
   "main": "./index.js",
   "scripts": {
