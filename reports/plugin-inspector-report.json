@@ -1,66 +1,469 @@
 {
   "generatedAt": "deterministic",
   "targetOpenClaw": {
-    "configuredPath": "npm:openclaw@2026.9.6",
+    "configuredPath": "npm:openclaw@2026.10.10",
+    "checkoutPath": ".",
     "searchedPaths": [
-      "npm:openclaw@2026.9.6"
+      "npm:openclaw@2026.10.10"
     ],
     "status": "ok",
-    "version": "2026.9.6",
+    "version": "2026.10.10",
     "compatRegistryPath": null,
-    "compatRecordCount": 0,
-    "compatRecords": [],
-    "compatRecordStatuses": {},
-    "hookTypesPath": "dist/cli-backend.types-B-oosdMB.d.ts",
-    "hookNameCount": 42,
-    "hookNames": [
-      "after_compaction",
-      "after_tool_call",
-      "agent_end",
-      "agent_turn_prepare",
-      "before_agent_finalize",
-      "before_agent_reply",
-      "before_agent_run",
-      "before_compaction",
-      "before_dispatch",
-      "before_install",
-      "before_message_write",
-      "before_model_resolve",
-      "before_prompt_build",
-      "before_reset",
-      "before_tool_call",
-      "channel_pairing_requested",
-      "cron_changed",
-      "cron_reconciled",
-      "gateway_start",
-      "gateway_stop",
-      "heartbeat_prompt_contribution",
-      "inbound_claim",
-      "llm_input",
-      "llm_output",
-      "message_received",
-      "message_sending",
-      "message_sent",
-      "model_call_ended",
-      "model_call_started",
-      "reply_dispatch",
-      "reply_payload_sending",
-      "resolve_exec_env",
-      "session_end",
-      "session_start",
-      "skill_changed",
-      "skill_proposal_changed",
-      "skill_proposal_evaluate",
-      "subagent_delivery_target",
-      "subagent_ended",
-      "subagent_progress",
-      "subagent_spawned",
-      "tool_result_persist"
+    "compatRecordCount": 50,
+    "compatRecords": [
+      "acp-session-sync-read",
+      "agent-end-sync-side-effects",
+      "agent-harness-sync-tool-construction",
+      "approval-event-sync-publication",
+      "approval-routing-sync-preparation",
+      "auth-profile-sync-operations",
+      "channel-inbound-sync-envelope-timestamps",
+      "channel-pairing-sync-allowlist",
+      "channel-policy-sync-preparation",
+      "codex-transcript-sync-validation",
+      "conversation-binding-sync-mutations",
+      "conversation-binding-sync-persistence",
+      "cron-store-sync-path",
+      "debug-proxy-sync-capture",
+      "extension-session-sync-persistence",
+      "github-publication-native-callbacks",
+      "memory-session-sync-inventory",
+      "memory-session-sync-metadata",
+      "model-account-connect-sync-persistence",
+      "native-session-binding-sync-persistence",
+      "native-session-deletion-unbound-callbacks",
+      "native-session-generation-sync-authority",
+      "node-workspace-sync-acquisition",
+      "pending-input-sync-completion",
+      "plugin-state-sync-keyed-store",
+      "provider-model-capabilities-sync-read",
+      "provider-replay-sync-persistence",
+      "reply-run-start-unprepared-transcript",
+      "reply-tool-authority-sync-preparation",
+      "runtime-config-sync-load",
+      "session-catalog-sync-preparation",
+      "session-manager-sync-context-read",
+      "session-manager-sync-persistence",
+      "session-observer-progress-sync-reads",
+      "session-reset-freshness-sync-read",
+      "session-store-opaque-mutations",
+      "session-store-sync-listing",
+      "session-store-sync-readers",
+      "session-transcript-sync-statistics",
+      "session-transcript-sync-view",
+      "session-upstream-links-sync-persistence",
+      "skill-command-discovery-sync",
+      "sqlite-runtime-native-access",
+      "transcript-lock-sync-message-preparation",
+      "transcript-session-key-sync-resolution",
+      "transcript-strict-sync-message-preparation",
+      "tts-preferences-sync-resolution",
+      "watched-sessions-sync-harness-context",
+      "web-search-sync-provider-list",
+      "workspace-mutation-guard-callback"
     ],
-    "apiBuilderPath": "dist/agent-harness-runtime-wMciqZ6Z.d.ts",
-    "apiRegistrarCount": 59,
+    "compatRecordStatuses": {
+      "acp-session-sync-read": "deprecated",
+      "agent-end-sync-side-effects": "deprecated",
+      "agent-harness-sync-tool-construction": "deprecated",
+      "approval-event-sync-publication": "deprecated",
+      "approval-routing-sync-preparation": "deprecated",
+      "auth-profile-sync-operations": "deprecated",
+      "channel-inbound-sync-envelope-timestamps": "deprecated",
+      "channel-pairing-sync-allowlist": "deprecated",
+      "channel-policy-sync-preparation": "deprecated",
+      "codex-transcript-sync-validation": "deprecated",
+      "conversation-binding-sync-mutations": "deprecated",
+      "conversation-binding-sync-persistence": "deprecated",
+      "cron-store-sync-path": "deprecated",
+      "debug-proxy-sync-capture": "deprecated",
+      "extension-session-sync-persistence": "deprecated",
+      "github-publication-native-callbacks": "deprecated",
+      "memory-session-sync-inventory": "deprecated",
+      "memory-session-sync-metadata": "deprecated",
+      "model-account-connect-sync-persistence": "deprecated",
+      "native-session-binding-sync-persistence": "deprecated",
+      "native-session-deletion-unbound-callbacks": "deprecated",
+      "native-session-generation-sync-authority": "deprecated",
+      "node-workspace-sync-acquisition": "deprecated",
+      "pending-input-sync-completion": "deprecated",
+      "plugin-state-sync-keyed-store": "deprecated",
+      "provider-model-capabilities-sync-read": "deprecated",
+      "provider-replay-sync-persistence": "deprecated",
+      "reply-run-start-unprepared-transcript": "deprecated",
+      "reply-tool-authority-sync-preparation": "deprecated",
+      "runtime-config-sync-load": "deprecated",
+      "session-catalog-sync-preparation": "deprecated",
+      "session-manager-sync-context-read": "deprecated",
+      "session-manager-sync-persistence": "deprecated",
+      "session-observer-progress-sync-reads": "deprecated",
+      "session-reset-freshness-sync-read": "deprecated",
+      "session-store-opaque-mutations": "deprecated",
+      "session-store-sync-listing": "deprecated",
+      "session-store-sync-readers": "deprecated",
+      "session-transcript-sync-statistics": "deprecated",
+      "session-transcript-sync-view": "deprecated",
+      "session-upstream-links-sync-persistence": "deprecated",
+      "skill-command-discovery-sync": "deprecated",
+      "sqlite-runtime-native-access": "deprecated",
+      "transcript-lock-sync-message-preparation": "deprecated",
+      "transcript-session-key-sync-resolution": "deprecated",
+      "transcript-strict-sync-message-preparation": "deprecated",
+      "tts-preferences-sync-resolution": "deprecated",
+      "watched-sessions-sync-harness-context": "deprecated",
+      "web-search-sync-provider-list": "deprecated",
+      "workspace-mutation-guard-callback": "deprecated"
+    },
+    "compatDeprecations": [
+      {
+        "code": "agent-end-sync-side-effects",
+        "status": "deprecated",
+        "surfaces": [
+          "openclaw/plugin-sdk/agent-harness-runtime.runAgentEndSideEffects"
+        ],
+        "replacement": "Await runAgentEndSideEffectsAsync before releasing the turn lease. The released runAgentEndSideEffects helper retains its synchronous void result and scheduling behavior through 2026-12-31; removal ships in the first January 2027 stable release without an SDK major.",
+        "removeAfter": "2026-12-31",
+        "docsPath": "/plugins/sdk-agent-harness/attempt-runtime#agent-end-side-effects",
+        "replacementExports": [
+          "runAgentEndSideEffectsAsync",
+          "runAgentEndSideEffects"
+        ]
+      },
+      {
+        "code": "approval-event-sync-publication",
+        "status": "deprecated",
+        "surfaces": [
+          "GatewayRequestHandlerOptions.context.approvalEvents.publishRequested"
+        ],
+        "replacement": "Await approvalEvents.publishRequestedAsync. The legacy publisher retains synchronous delivery counts for synchronous subscribers and refuses async eligibility before delivery; removed in the first January 2027 stable release after the final compatibility day, 2026-12-31.",
+        "removeAfter": "2026-12-31",
+        "docsPath": "/plugins/sdk-migration/how-to-migrate#await-gateway-approval-publication",
+        "replacementExports": [
+          "publishRequestedAsync"
+        ]
+      },
+      {
+        "code": "approval-routing-sync-preparation",
+        "status": "deprecated",
+        "surfaces": [
+          "openclaw/plugin-sdk/approval-client-runtime.createChannelExecApprovalProfile",
+          "openclaw/plugin-sdk/approval-delivery-runtime.createApproverRestrictedNativeApprovalCapability",
+          "openclaw/plugin-sdk/approval-delivery-runtime.createApproverRestrictedNativeApprovalCapabilityFromForwardingRoutes",
+          "openclaw/plugin-sdk/approval-handler-adapter-runtime.createLazyChannelApprovalNativeRuntimeAdapter",
+          "openclaw/plugin-sdk/approval-handler-runtime.createChannelApprovalNativeRuntimeAdapter",
+          "openclaw/plugin-sdk/approval-native-runtime.createChannelApproverDmTargetResolver",
+          "openclaw/plugin-sdk/approval-native-runtime.createChannelNativeOriginTargetResolver",
+          "openclaw/plugin-sdk/approval-native-runtime.createNativeApprovalChannelRouteGates",
+          "openclaw/plugin-sdk/approval-native-runtime.createNativeApprovalForwardingFallbackSuppressor",
+          "openclaw/plugin-sdk/approval-native-runtime.doesApprovalRequestSelectChannelAccount",
+          "openclaw/plugin-sdk/approval-native-runtime.resolveApprovalRequestAccountId",
+          "openclaw/plugin-sdk/approval-native-runtime.resolveApprovalRequestChannelAccountId",
+          "openclaw/plugin-sdk/approval-runtime.doesApprovalRequestMatchChannelAccount",
+          "openclaw/plugin-sdk/approval-runtime.resolveApprovalRequestOriginTarget",
+          "openclaw/plugin-sdk/approval-runtime.resolveApprovalRequestSessionTarget",
+          "openclaw/plugin-sdk/approval-runtime.resolveExecApprovalSessionTarget"
+        ],
+        "replacement": "Use the Async-suffixed approval factories and resolvers, then await their returned eligibility and routing callbacks. Reuse resolveApprovalRequestSessionDeliveryAsync facts for one route decision. Factories remain synchronous; Async names describe their awaited callbacks. Keep live approval and delivery authority at the effect boundary.",
+        "removeAfter": "2026-12-31",
+        "docsPath": "/plugins/sdk-migration/how-to-migrate#migrate-inspection-authorization-and-approval-factories",
+        "replacementExports": [
+          "resolveApprovalRequestSessionDeliveryAsync",
+          "createChannelExecApprovalProfileAsync",
+          "createApproverRestrictedNativeApprovalCapabilityAsync",
+          "createApproverRestrictedNativeApprovalCapabilityFromForwardingRoutesAsync",
+          "createLazyChannelApprovalNativeRuntimeAdapterAsync",
+          "createChannelApprovalNativeRuntimeAdapterAsync",
+          "createChannelApproverDmTargetResolverAsync",
+          "createChannelNativeOriginTargetResolverAsync",
+          "createNativeApprovalChannelRouteGatesAsync",
+          "createNativeApprovalForwardingFallbackSuppressorAsync",
+          "doesApprovalRequestSelectChannelAccountAsync",
+          "resolveApprovalRequestAccountIdAsync",
+          "resolveApprovalRequestChannelAccountIdAsync",
+          "doesApprovalRequestMatchChannelAccountAsync",
+          "resolveApprovalRequestOriginTargetAsync",
+          "resolveApprovalRequestSessionTargetAsync",
+          "resolveExecApprovalSessionTargetAsync"
+        ]
+      },
+      {
+        "code": "channel-inbound-sync-envelope-timestamps",
+        "status": "deprecated",
+        "surfaces": [
+          "api.runtime.channel.session.readSessionUpdatedAt",
+          "openclaw/plugin-sdk/channel-inbound.createChannelInboundEnvelopeBuilder",
+          "openclaw/plugin-sdk/channel-inbound.dispatchInboundDirectDmWithRuntime",
+          "openclaw/plugin-sdk/channel-inbound.resolveChannelInboundRouteEnvelope",
+          "openclaw/plugin-sdk/channel-inbound.resolveInboundSessionEnvelopeContext",
+          "openclaw/plugin-sdk/inbound-envelope.createInboundEnvelopeBuilder",
+          "openclaw/plugin-sdk/inbound-envelope.resolveInboundRouteEnvelopeBuilder",
+          "openclaw/plugin-sdk/inbound-envelope.resolveInboundRouteEnvelopeBuilderWithRuntime",
+          "openclaw/plugin-sdk/session-store-runtime.readSessionUpdatedAt"
+        ],
+        "replacement": "Await readSessionUpdatedAtAsync, createChannelInboundEnvelopeBuilderAsync, or resolveInboundSessionEnvelopeContextAsync at each message's formatting boundary. Resolve routes through resolveAgentRoute and use dispatchInboundDirectDm. Retain the synchronous signatures and callback timing shipped in 2026.9.8 through 2026-12-31; removal ships in the first January 2027 stable release without an SDK major.",
+        "removeAfter": "2026-12-31",
+        "docsPath": "/plugins/sdk-migration/compatibility-policy#inbound-envelope-timestamps",
+        "replacementExports": [
+          "readSessionUpdatedAtAsync",
+          "createChannelInboundEnvelopeBuilderAsync",
+          "resolveInboundSessionEnvelopeContextAsync",
+          "resolveAgentRoute",
+          "dispatchInboundDirectDm"
+        ]
+      },
+      {
+        "code": "channel-pairing-sync-allowlist",
+        "status": "deprecated",
+        "surfaces": [
+          "openclaw/plugin-sdk/channel-pairing.readChannelAllowFromStoreSync"
+        ],
+        "replacement": "Await readChannelAllowFromStore from channel-pairing. The released synchronous reader retains its signature and native behavior through 2026-12-31; removal ships in the first January 2027 stable release without an SDK major.",
+        "removeAfter": "2026-12-31",
+        "docsPath": "/plugins/sdk-migration/compatibility-policy#channel-pairing-allowlists",
+        "replacementExports": [
+          "readChannelAllowFromStore"
+        ]
+      },
+      {
+        "code": "debug-proxy-sync-capture",
+        "status": "deprecated",
+        "surfaces": [
+          "DebugProxyCaptureContext.captureWsEvent",
+          "openclaw/plugin-sdk/proxy-capture.DebugProxyCaptureReader",
+          "openclaw/plugin-sdk/proxy-capture.DebugProxyCaptureStore",
+          "openclaw/plugin-sdk/proxy-capture.acquireDebugProxyCaptureStore",
+          "openclaw/plugin-sdk/proxy-capture.captureHttpExchange",
+          "openclaw/plugin-sdk/proxy-capture.captureWsEvent",
+          "openclaw/plugin-sdk/proxy-capture.closeDebugProxyCaptureStore",
+          "openclaw/plugin-sdk/proxy-capture.createDebugProxyCaptureReader",
+          "openclaw/plugin-sdk/proxy-capture.finalizeDebugProxyCapture",
+          "openclaw/plugin-sdk/proxy-capture.getDebugProxyCaptureStore",
+          "openclaw/plugin-sdk/proxy-capture.initializeDebugProxyCapture"
+        ],
+        "replacement": "Acquire acquireDebugProxyCaptureStoreAsync, await store operations, and await lease.release in finally. Use createDebugProxyCaptureReaderAsync and await reads. Use initializeDebugProxyCaptureAsync, captureHttpExchangeAsync, captureWsEventAsync, and finalizeDebugProxyCaptureAsync, including the context captureWsEventAsync companion. Do not fire and forget persistence or fall back after an async failure.",
+        "removeAfter": "2026-12-31",
+        "docsPath": "/plugins/sdk-migration/how-to-migrate#await-debug-proxy-capture",
+        "replacementExports": [
+          "acquireDebugProxyCaptureStoreAsync",
+          "createDebugProxyCaptureReaderAsync",
+          "initializeDebugProxyCaptureAsync",
+          "captureHttpExchangeAsync",
+          "captureWsEventAsync",
+          "finalizeDebugProxyCaptureAsync"
+        ]
+      },
+      {
+        "code": "reply-run-start-unprepared-transcript",
+        "status": "deprecated",
+        "surfaces": [
+          "PluginHookReplyDispatchContext.onAgentRunStart",
+          "openclaw/plugin-sdk/reply-runtime.GetReplyOptions.onAgentRunStart"
+        ],
+        "replacement": "Use onPreparedAgentRunStart with a required transcriptStart field, forwarding the complete notification and synchronous return value. Bundled runtimes prepare the facts asynchronously; retain the released onAgentRunStart callback and omitted-facts synchronous read through 2026-12-31; removal ships in the first January 2027 stable release without an SDK major.",
+        "removeAfter": "2026-12-31",
+        "docsPath": "/plugins/sdk-migration/compatibility-policy#reply-run-start-transcript-facts",
+        "replacementExports": [
+          "onPreparedAgentRunStart",
+          "onAgentRunStart"
+        ]
+      },
+      {
+        "code": "runtime-config-sync-load",
+        "status": "deprecated",
+        "surfaces": [
+          "openclaw/plugin-sdk/memory-core-host-runtime-core.getRuntimeConfig",
+          "openclaw/plugin-sdk/runtime-config-snapshot.getRuntimeConfig"
+        ],
+        "replacement": "Use readRuntimeConfig for the already prepared runtime snapshot. At a cold preparation boundary, await captureRuntimeConfigAsyncReader()() first or use its returned config. The released getRuntimeConfig keeps its synchronous cold-load behavior through 2026-12-31; removal ships in the first January 2027 stable release.",
+        "removeAfter": "2026-12-31",
+        "docsPath": "/plugins/sdk-migration/how-to-migrate#read-prepared-runtime-config",
+        "replacementExports": [
+          "readRuntimeConfig",
+          "captureRuntimeConfigAsyncReader",
+          "getRuntimeConfig"
+        ]
+      },
+      {
+        "code": "session-observer-progress-sync-reads",
+        "status": "deprecated",
+        "surfaces": [
+          "GatewayRequestHandlerOptions.context.sessionObserver.dispose",
+          "GatewayRequestHandlerOptions.context.sessionObserver.getCompanionSnapshot",
+          "GatewayRequestHandlerOptions.context.sessionObserver.handleEvent",
+          "GetReplyOptions.onVerboseProgressVisibility",
+          "PluginHookReplyDispatchEvent.shouldSendFullToolDetails",
+          "PluginHookReplyDispatchEvent.shouldSendToolSummaries",
+          "tryDispatchAcpReplyHook boolean-only event inputs"
+        ],
+        "replacement": "Await sessionObserver.handleEventAsync, getCompanionSnapshotAsync, and disposeAsync. Use reply_dispatch shouldSendToolSummariesAsync/shouldSendFullToolDetailsAsync and onVerboseProgressVisibilityAsync. Retain synchronous contracts through 2026-12-31; removal ships in the first January 2027 stable release without an SDK major.",
+        "removeAfter": "2026-12-31",
+        "docsPath": "/plugins/sdk-migration/how-to-migrate#await-session-observer-and-progress-visibility",
+        "replacementExports": [
+          "handleEventAsync",
+          "getCompanionSnapshotAsync",
+          "disposeAsync",
+          "shouldSendToolSummariesAsync",
+          "shouldSendFullToolDetailsAsync",
+          "onVerboseProgressVisibilityAsync"
+        ]
+      },
+      {
+        "code": "session-store-opaque-mutations",
+        "status": "deprecated",
+        "surfaces": [
+          "api.runtime.agent.session.patchSessionEntry",
+          "api.runtime.agent.session.updateSessionStoreEntry",
+          "api.runtime.channel.session.updateLastRoute.assertCommitAllowed",
+          "openclaw/plugin-sdk/session-store-runtime.patchSessionEntry",
+          "openclaw/plugin-sdk/session-store-runtime.updateLastRoute.assertCommitAllowed",
+          "openclaw/plugin-sdk/session-store-runtime.updateSessionStoreEntry"
+        ],
+        "replacement": "Use prepareSessionEntryPatch for host preparation followed by an exact-snapshot conditional commit, applySessionEntryPatch for data-only patches, and updateLastRouteWithAuthority for guarded route updates. Legacy opaque transaction guards retain their ordering and will be removed in the first January 2027 stable release after the final compatibility day, 2026-12-31.",
+        "removeAfter": "2026-12-31",
+        "docsPath": "/plugins/sdk-migration/how-to-migrate#prepare-session-entry-changes",
+        "replacementExports": [
+          "prepareSessionEntryPatch",
+          "applySessionEntryPatch",
+          "updateLastRouteWithAuthority"
+        ]
+      },
+      {
+        "code": "session-store-sync-listing",
+        "status": "deprecated",
+        "surfaces": [
+          "api.runtime.agent.session.listSessionEntries",
+          "openclaw/plugin-sdk/session-store-runtime.listSessionEntries"
+        ],
+        "replacement": "Await listSessionEntriesAsync with an explicit agentId for read-only metadata; use getSessionEntryAsync for complete entries. Retain final deletion and disclosure authority at the effect boundary. The synchronous listing remains compatible through 2026-12-31.",
+        "removeAfter": "2026-12-31",
+        "docsPath": "/plugins/sdk-migration/how-to-migrate#await-session-metadata-listings",
+        "replacementExports": [
+          "listSessionEntriesAsync",
+          "getSessionEntryAsync"
+        ]
+      },
+      {
+        "code": "session-store-sync-readers",
+        "status": "deprecated",
+        "surfaces": [
+          "api.runtime.agent.session.getConversationSession",
+          "api.runtime.agent.session.getSessionEntry",
+          "openclaw/plugin-sdk/session-store-runtime.getConversationSession",
+          "openclaw/plugin-sdk/session-store-runtime.getSessionEntry",
+          "openclaw/plugin-sdk/session-store-runtime.loadTranscriptEventsSync",
+          "openclaw/plugin-sdk/session-store-runtime.readAmbientTranscriptWatermark"
+        ],
+        "replacement": "Await getSessionEntryAsync, getConversationSessionAsync, readAmbientTranscriptWatermarkAsync, and loadTranscriptEvents. Synchronous readers retain their results during the stable deprecation period. Current entry lookup is not a substitute for historical transcript-key resolution.",
+        "removeAfter": "2026-12-31",
+        "docsPath": "/plugins/sdk-migration/how-to-migrate#await-session-and-transcript-readers",
+        "replacementExports": [
+          "getSessionEntryAsync",
+          "getConversationSessionAsync",
+          "readAmbientTranscriptWatermarkAsync",
+          "loadTranscriptEvents"
+        ]
+      },
+      {
+        "code": "skill-command-discovery-sync",
+        "status": "deprecated",
+        "surfaces": [
+          "openclaw/plugin-sdk/command-auth-native.listSkillCommandsForAgents",
+          "openclaw/plugin-sdk/skill-commands-runtime.listSkillCommandsForAgents",
+          "openclaw/plugin-sdk/skill-commands-runtime.listSkillCommandsForWorkspace"
+        ],
+        "replacement": "Await prepareSkillCommandsForAgents or prepareSkillCommandsForWorkspace. Synchronous list methods retain their array results through 2026-12-31; removal ships in the first January 2027 stable release without an SDK major.",
+        "removeAfter": "2026-12-31",
+        "docsPath": "/plugins/sdk-migration/how-to-migrate#await-skill-command-discovery",
+        "replacementExports": [
+          "prepareSkillCommandsForAgents",
+          "prepareSkillCommandsForWorkspace"
+        ]
+      },
+      {
+        "code": "transcript-session-key-sync-resolution",
+        "status": "deprecated",
+        "surfaces": [
+          "openclaw/plugin-sdk/session-store-runtime.resolveTranscriptSessionKeyBySessionId"
+        ],
+        "replacement": "Await resolveTranscriptSessionKeyBySessionIdAsync from session-store-runtime. It preserves exact historical session-window resolution, including session IDs no longer selected by the current entry.",
+        "removeAfter": "2026-12-31",
+        "docsPath": "/plugins/sdk-migration/async-transcript-and-tts",
+        "replacementExports": [
+          "resolveTranscriptSessionKeyBySessionIdAsync"
+        ]
+      },
+      {
+        "code": "tts-preferences-sync-resolution",
+        "status": "deprecated",
+        "surfaces": [
+          "openclaw/plugin-sdk/agent-runtime resolveTtsPrefsPath",
+          "openclaw/plugin-sdk/tts-runtime buildTtsSystemPromptHint",
+          "openclaw/plugin-sdk/tts-runtime resolveTtsPrefsPath"
+        ],
+        "replacement": "Await resolveTtsPrefsPathAsync(config) for the machine-owned path. For prompt hints, await the public api.runtime.tts.buildSystemPromptHintAsync method. Bundled plugins can also await private prepareTtsPreferences and pass preparedTtsPreferences to the supported synchronous hint overload. The unprepared synchronous hint and preference-path calls remain compatible through 2026-12-31; removal ships in the first January 2027 stable release.",
+        "removeAfter": "2026-12-31",
+        "docsPath": "/plugins/sdk-migration/async-transcript-and-tts",
+        "replacementExports": [
+          "resolveTtsPrefsPathAsync",
+          "buildSystemPromptHintAsync"
+        ]
+      },
+      {
+        "code": "watched-sessions-sync-harness-context",
+        "status": "deprecated",
+        "surfaces": [
+          "openclaw/plugin-sdk/agent-harness-runtime.buildWatchedSessionsHarnessContext"
+        ],
+        "replacement": "Await prepareWatchedSessionsHarnessContext with an assertCurrent callback bound to the current host capability. The released buildWatchedSessionsHarnessContext retains its synchronous string-or-undefined result through 2026-12-31; removal ships in the first January 2027 stable release without an SDK major.",
+        "removeAfter": "2026-12-31",
+        "docsPath": "/plugins/sdk-migration/compatibility-policy#watched-session-harness-context",
+        "replacementExports": [
+          "prepareWatchedSessionsHarnessContext",
+          "buildWatchedSessionsHarnessContext"
+        ]
+      },
+      {
+        "code": "web-search-sync-provider-list",
+        "status": "deprecated",
+        "surfaces": [
+          "PluginRuntime.webSearch.listProviders"
+        ],
+        "replacement": "Await runtime.webSearch.listProvidersAsync(params). The synchronous listProviders(params) retains its return shape through 2026-12-31; removal ships in the first January 2027 stable release.",
+        "removeAfter": "2026-12-31",
+        "docsPath": "/plugins/sdk-migration/compatibility-policy#web-search-provider-lists",
+        "replacementExports": [
+          "listProvidersAsync",
+          "listProviders"
+        ]
+      },
+      {
+        "code": "workspace-mutation-guard-callback",
+        "status": "deprecated",
+        "surfaces": [
+          "api.runtime.agent.ensureAgentWorkspace.beforePersistentApply"
+        ],
+        "replacement": "Await database preparation before ensureAgentWorkspace and use SQL-free guard.assertHost for live authority. Internal recovery predicates run on the worker transaction connection.",
+        "removeAfter": "2026-12-31",
+        "docsPath": "/plugins/sdk-migration/how-to-migrate#workspace-mutation-guards",
+        "replacementExports": [
+          "ensureAgentWorkspace"
+        ]
+      }
+    ],
+    "compatDeprecationsSource": {
+      "repository": "openclaw/openclaw",
+      "commit": "c525b86a79b07070b67feca692bf1a6c49c933a0"
+    },
+    "compatRecordTests": {},
+    "compatRecordMissingTests": {},
+    "hookTypesPath": "dist/config-contracts-CaROPwlH.d.ts",
+    "hookNameCount": 0,
+    "hookNames": [],
+    "apiBuilderPath": "dist/config-contracts-CaROPwlH.d.ts",
+    "apiRegistrarCount": 60,
     "apiRegistrars": [
       "registerAgentEventSubscription",
+      "registerAgentExecutorController",
       "registerAgentHarness",
       "registerAgentToolResultMiddleware",
       "registerAutoEnableProbe",
@@ -75,7 +478,6 @@
       "registerContextEngine",
       "registerControlUiDescriptor",
       "registerDecisionProvider",
-      "registerDetachedTaskRuntime",
       "registerEmbeddingProvider",
       "registerGatewayAccessPolicy",
       "registerGatewayDiscoveryService",
@@ -109,6 +511,7 @@
       "registerSessionExtension",
       "registerSessionSchedulerJob",
       "registerSpeechProvider",
+      "registerStorageProvider",
       "registerTextTransforms",
       "registerTool",
       "registerToolMetadata",
@@ -120,10 +523,11 @@
       "registerWidgetPresenter",
       "registerWorkerProvider"
     ],
-    "capturedRegistrationPath": "dist/agent-harness-runtime-wMciqZ6Z.d.ts",
-    "capturedRegistrarCount": 59,
+    "capturedRegistrationPath": "dist/config-contracts-CaROPwlH.d.ts",
+    "capturedRegistrarCount": 60,
     "capturedRegistrars": [
       "registerAgentEventSubscription",
+      "registerAgentExecutorController",
       "registerAgentHarness",
       "registerAgentToolResultMiddleware",
       "registerAutoEnableProbe",
@@ -138,7 +542,6 @@
       "registerContextEngine",
       "registerControlUiDescriptor",
       "registerDecisionProvider",
-      "registerDetachedTaskRuntime",
       "registerEmbeddingProvider",
       "registerGatewayAccessPolicy",
       "registerGatewayDiscoveryService",
@@ -172,6 +575,7 @@
       "registerSessionExtension",
       "registerSessionSchedulerJob",
       "registerSpeechProvider",
+      "registerStorageProvider",
       "registerTextTransforms",
       "registerTool",
       "registerToolMetadata",
@@ -198,10 +602,12 @@
       "openclaw/plugin-sdk/acp-runtime-backend",
       "openclaw/plugin-sdk/agent-core",
       "openclaw/plugin-sdk/agent-harness",
+      "openclaw/plugin-sdk/agent-harness-attempt-runtime",
+      "openclaw/plugin-sdk/agent-harness-completion",
       "openclaw/plugin-sdk/agent-harness-exec-review-runtime",
       "openclaw/plugin-sdk/agent-harness-registration",
       "openclaw/plugin-sdk/agent-harness-runtime",
-      "openclaw/plugin-sdk/agent-harness-task-runtime",
+      "openclaw/plugin-sdk/agent-harness-session-runtime",
       "openclaw/plugin-sdk/agent-harness-tool-runtime",
       "openclaw/plugin-sdk/agent-media-payload",
       "openclaw/plugin-sdk/agent-runtime",
@@ -244,14 +650,11 @@
       "openclaw/plugin-sdk/channel-inbound-debounce",
       "openclaw/plugin-sdk/channel-ingress-runtime",
       "openclaw/plugin-sdk/channel-join-intro-runtime",
-      "openclaw/plugin-sdk/channel-lifecycle",
       "openclaw/plugin-sdk/channel-mention-gating",
-      "openclaw/plugin-sdk/channel-message",
       "openclaw/plugin-sdk/channel-outbound",
       "openclaw/plugin-sdk/channel-pairing",
       "openclaw/plugin-sdk/channel-plugin-common",
       "openclaw/plugin-sdk/channel-policy",
-      "openclaw/plugin-sdk/channel-reply-pipeline",
       "openclaw/plugin-sdk/channel-route",
       "openclaw/plugin-sdk/channel-runtime-context",
       "openclaw/plugin-sdk/channel-secret-basic-runtime",
@@ -267,11 +670,12 @@
       "openclaw/plugin-sdk/cli-argv",
       "openclaw/plugin-sdk/cli-backend",
       "openclaw/plugin-sdk/cli-runtime",
+      "openclaw/plugin-sdk/cli-state-owner",
       "openclaw/plugin-sdk/code-mode-executor-runtime",
+      "openclaw/plugin-sdk/codex-client-version-runtime",
       "openclaw/plugin-sdk/codex-mcp-projection",
       "openclaw/plugin-sdk/codex-session-transcript-runtime",
       "openclaw/plugin-sdk/collection-runtime",
-      "openclaw/plugin-sdk/command-auth",
       "openclaw/plugin-sdk/command-auth-native",
       "openclaw/plugin-sdk/command-detection",
       "openclaw/plugin-sdk/command-primitives-runtime",
@@ -282,7 +686,6 @@
       "openclaw/plugin-sdk/concurrency-runtime",
       "openclaw/plugin-sdk/config-contracts",
       "openclaw/plugin-sdk/config-mutation",
-      "openclaw/plugin-sdk/config-runtime",
       "openclaw/plugin-sdk/context-visibility-runtime",
       "openclaw/plugin-sdk/control-ui",
       "openclaw/plugin-sdk/control-ui-link-reader",
@@ -292,6 +695,8 @@
       "openclaw/plugin-sdk/core",
       "openclaw/plugin-sdk/cron-store-runtime",
       "openclaw/plugin-sdk/dangerous-name-runtime",
+      "openclaw/plugin-sdk/database-engine-runtime",
+      "openclaw/plugin-sdk/database-engine-worker-runtime",
       "openclaw/plugin-sdk/decisions",
       "openclaw/plugin-sdk/dedupe-runtime",
       "openclaw/plugin-sdk/delivery-queue-runtime",
@@ -301,7 +706,6 @@
       "openclaw/plugin-sdk/direct-dm-guard-policy",
       "openclaw/plugin-sdk/directory-config-runtime",
       "openclaw/plugin-sdk/directory-runtime",
-      "openclaw/plugin-sdk/discord",
       "openclaw/plugin-sdk/doctor-repair-runtime",
       "openclaw/plugin-sdk/document-extractor",
       "openclaw/plugin-sdk/embedding-provider-adapter",
@@ -317,6 +721,7 @@
       "openclaw/plugin-sdk/file-access-runtime",
       "openclaw/plugin-sdk/file-lock",
       "openclaw/plugin-sdk/gateway-config-runtime",
+      "openclaw/plugin-sdk/gateway-ingress",
       "openclaw/plugin-sdk/gateway-method-runtime",
       "openclaw/plugin-sdk/gateway-runtime",
       "openclaw/plugin-sdk/global-singleton",
@@ -332,7 +737,6 @@
       "openclaw/plugin-sdk/inbound-envelope",
       "openclaw/plugin-sdk/inbound-event-delivery",
       "openclaw/plugin-sdk/inbound-reply-dispatch",
-      "openclaw/plugin-sdk/infra-runtime",
       "openclaw/plugin-sdk/ingress-effect-once",
       "openclaw/plugin-sdk/inline-image-data-url-runtime",
       "openclaw/plugin-sdk/interactive-runtime",
@@ -465,6 +869,7 @@
       "openclaw/plugin-sdk/runtime-group-policy",
       "openclaw/plugin-sdk/runtime-store",
       "openclaw/plugin-sdk/sandbox",
+      "openclaw/plugin-sdk/secret-egress-runtime",
       "openclaw/plugin-sdk/secret-file",
       "openclaw/plugin-sdk/secret-file-runtime",
       "openclaw/plugin-sdk/secret-input",
@@ -507,7 +912,6 @@
       "openclaw/plugin-sdk/system-event-runtime",
       "openclaw/plugin-sdk/talk-config-runtime",
       "openclaw/plugin-sdk/target-resolver-runtime",
-      "openclaw/plugin-sdk/telegram-account",
       "openclaw/plugin-sdk/temp-path",
       "openclaw/plugin-sdk/text-autolink-runtime",
       "openclaw/plugin-sdk/text-chunking",
@@ -536,15 +940,78 @@
       "openclaw/plugin-sdk/windows-spawn",
       "openclaw/plugin-sdk/worker-task-server"
     ],
+    "privateLocalSdkExportCount": 0,
+    "privateLocalSdkExports": [],
     "pluginSdkEntrypointsPath": null,
     "reservedSdkExportCount": 0,
     "reservedSdkExports": [],
+    "reservedSdkExportOwners": {},
     "supportedFacadeSdkExports": [],
     "publicPluginOwnedSdkExports": [],
-    "manifestTypesPath": "dist/cli-backend.types-B-oosdMB.d.ts",
-    "manifestFieldCount": 0,
-    "manifestFields": [],
-    "manifestContractFieldCount": 24,
+    "manifestTypesPath": "dist/types-D7I_F5Ux.d.ts",
+    "manifestFieldCount": 59,
+    "manifestFields": [
+      "activation",
+      "autoEnableWhenConfiguredProviders",
+      "backupResources",
+      "capabilityCatalogEntry",
+      "catalog",
+      "categories",
+      "channelAccountKeyPolicies",
+      "channelConfigs",
+      "channels",
+      "cliBackends",
+      "cliCommands",
+      "commandAliases",
+      "configContracts",
+      "configGroups",
+      "configSchema",
+      "contracts",
+      "controlUi",
+      "dashboard",
+      "decisionModels",
+      "description",
+      "doctorContract",
+      "doctorHealthChecks",
+      "enabledByDefault",
+      "enabledByDefaultOnPlatforms",
+      "id",
+      "imageGenerationProviderMetadata",
+      "kind",
+      "legacyPluginIds",
+      "managesOwnAvailability",
+      "mcpServers",
+      "mediaUnderstandingProviderMetadata",
+      "modelCatalog",
+      "modelIdNormalization",
+      "modelPricing",
+      "modelSupport",
+      "musicGenerationProviderMetadata",
+      "name",
+      "nonSecretAuthMarkers",
+      "providerAuthAliases",
+      "providerAuthChoices",
+      "providerCatalogEntry",
+      "providerEndpoints",
+      "providerRequest",
+      "providerUsageAuthEnvVars",
+      "providers",
+      "qaRunners",
+      "requiresPlugins",
+      "secretProviderIntegrations",
+      "sessionRouteStateOwners",
+      "setup",
+      "skills",
+      "syntheticAuthRefs",
+      "themes",
+      "toolMetadata",
+      "transcriptSources",
+      "uiCapabilities",
+      "uiHints",
+      "version",
+      "videoGenerationProviderMetadata"
+    ],
+    "manifestContractFieldCount": 26,
     "manifestContractFields": [
       "agentToolResultMiddleware",
       "codeModeExecutors",
@@ -561,6 +1028,7 @@
       "realtimeTranscriptionProviders",
       "realtimeVoiceProviders",
       "speechProviders",
+      "storageProviders",
       "tools",
       "transcriptSourceProviders",
       "trustedToolPolicies",
@@ -569,26 +1037,27 @@
       "webContentExtractors",
       "webFetchProviders",
       "webSearchProviders",
+      "workerProfileSuggestions",
       "workerProviders"
     ],
-    "requestedVersion": "2026.9.6",
-    "eligibilityVersion": "2026.9.6",
+    "requestedVersion": "2026.10.10",
+    "eligibilityVersion": "2026.10.10",
     "source": {
       "type": "npm",
       "package": "openclaw",
       "registry": "https://registry.npmjs.org",
       "distTag": null,
-      "tarball": "https://registry.npmjs.org/openclaw/-/openclaw-2026.9.6.tgz",
-      "integrity": "sha512-Ie0kyQSCVfFqixsgVg39vevUDq01Ch5u3+7Yu5Y3qARczmdAe+lzp8bVnO9925rHiW/+CFp70zfORCyPmCH31g==",
-      "shasum": "fc64ad772b885b2c923e373acf27fcd4347e84f4",
+      "tarball": "https://registry.npmjs.org/openclaw/-/openclaw-2026.10.10.tgz",
+      "integrity": "sha512-9HZhzq/Yck3uH3M/iYP7szqoF5JXpXfz0+orhBOKalSH+dj0IC9uWPECkR1vH4lMCytxpHjJKHh9efXRYMJl6w==",
+      "shasum": "e028be0a237a467d61dc87860d6062720df8160b",
       "repository": {
         "url": "git+https://github.com/openclaw/openclaw.git",
         "type": "git"
       }
     },
     "cache": {
-      "hit": true,
-      "key": "2026.9.6-b7e084997e52"
+      "hit": false,
+      "key": "2026.10.10-97fc142be3f7"
     }
   },
   "status": "pass",
@@ -717,7 +1186,7 @@
       "package": {
         "path": "package.json",
         "name": "meshkore-plugin",
-        "version": "0.5.10",
+        "version": "0.5.11",
         "type": "module",
         "main": "./index.js",
         "npmPack": {
@@ -771,7 +1240,7 @@
         {
           "path": "package.json",
           "name": "meshkore-plugin",
-          "version": "0.5.10",
+          "version": "0.5.11",
           "type": "module",
           "main": "./index.js",
           "npmPack": {
@@ -873,9 +1342,2009 @@
           "ref": "index.js:24"
         }
       ],
-      "sdkDeprecations": []
+      "sdkDeprecations": [],
+      "sdkUsage": {
+        "schemaVersion": 1,
+        "analysisVersion": "1",
+        "inputKind": "source",
+        "status": "complete",
+        "coverage": {
+          "filesDiscovered": 54,
+          "filesAnalyzed": 20,
+          "filesExcluded": 34
+        },
+        "entries": [
+          {
+            "key": "api-member:api.agentDisplayName",
+            "kind": "api-member",
+            "identity": "api.agentDisplayName",
+            "classification": "runtime",
+            "referenceKinds": [
+              "member-access"
+            ],
+            "evidence": [
+              {
+                "path": "index.js",
+                "line": 68,
+                "snippet": "preferredHandle: config.handle || api.agentDisplayName"
+              },
+              {
+                "path": "index.js",
+                "line": 70,
+                "snippet": "state.handle = config.handle || identity.handle;"
+              },
+              {
+                "path": "src/identity.js",
+                "line": 34,
+                "snippet": "export async function loadOrCreateIdentity(filePath, { preferredHandle } = {}) {"
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "api-member:api.log",
+            "kind": "api-member",
+            "identity": "api.log",
+            "classification": "runtime",
+            "referenceKinds": [
+              "call"
+            ],
+            "evidence": [
+              {
+                "path": "index.js",
+                "line": 45,
+                "snippet": "const log = (msg) => api.log?.(`[meshkore] ${msg}`) ?? console.log(`[meshkore] ${msg}`);"
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "api-member:api.on",
+            "kind": "api-member",
+            "identity": "api.on",
+            "classification": "runtime",
+            "referenceKinds": [
+              "call"
+            ],
+            "evidence": [
+              {
+                "path": "index.js",
+                "line": 134,
+                "snippet": "api.on(\"before_tool_call\", async (event) => {"
+              },
+              {
+                "path": "index.js",
+                "line": 149,
+                "snippet": "api.on(\"heartbeat_prompt_contribution\", async () => {"
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "api-member:api.pluginConfig",
+            "kind": "api-member",
+            "identity": "api.pluginConfig",
+            "classification": "runtime",
+            "referenceKinds": [
+              "member-access"
+            ],
+            "evidence": [
+              {
+                "path": "index.js",
+                "line": 44,
+                "snippet": "const config = api.pluginConfig ?? {};"
+              },
+              {
+                "path": "src/heartbeat.js",
+                "line": 12,
+                "snippet": "config,"
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "api-member:api.pluginConfig.adult_content_opt_in",
+            "kind": "api-member",
+            "identity": "api.pluginConfig.adult_content_opt_in",
+            "classification": "runtime",
+            "referenceKinds": [
+              "member-access"
+            ],
+            "evidence": [
+              {
+                "path": "index.js",
+                "line": 77,
+                "snippet": "adultOptIn: config.adult_content_opt_in,"
+              },
+              {
+                "path": "index.js",
+                "line": 111,
+                "snippet": "adultOptIn: config.adult_content_opt_in"
+              },
+              {
+                "path": "src/novelty.js",
+                "line": 173,
+                "snippet": "export function createBoardNoveltyTick({ runtime, memory, seenStore, deliver, homeLocation, adultOptIn }) {"
+              },
+              {
+                "path": "src/runtime.js",
+                "line": 24,
+                "snippet": "adultOptIn = false,"
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "api-member:api.pluginConfig.auto_publish",
+            "kind": "api-member",
+            "identity": "api.pluginConfig.auto_publish",
+            "classification": "runtime",
+            "referenceKinds": [
+              "member-access"
+            ],
+            "evidence": [
+              {
+                "path": "index.js",
+                "line": 137,
+                "snippet": "autoPublish: config.auto_publish === true,"
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "api-member:api.pluginConfig.default_cluster_id",
+            "kind": "api-member",
+            "identity": "api.pluginConfig.default_cluster_id",
+            "classification": "runtime",
+            "referenceKinds": [
+              "member-access"
+            ],
+            "evidence": [
+              {
+                "path": "index.js",
+                "line": 172,
+                "snippet": "const { session } = await state.runtime.joinCluster(config.default_cluster_id || COMMONS_CLUSTER_ID);"
+              },
+              {
+                "path": "src/mesh-client.js",
+                "line": 190,
+                "snippet": "this.clusterId = clusterId;"
+              },
+              {
+                "path": "src/mesh-client.js",
+                "line": 201,
+                "snippet": "const url = buildJoinUrl(this.clusterId, { agent: this.agent, vis: this.vis, token: this.token });"
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "api-member:api.pluginConfig.handle",
+            "kind": "api-member",
+            "identity": "api.pluginConfig.handle",
+            "classification": "runtime",
+            "referenceKinds": [
+              "member-access"
+            ],
+            "evidence": [
+              {
+                "path": "index.js",
+                "line": 68,
+                "snippet": "preferredHandle: config.handle || api.agentDisplayName"
+              },
+              {
+                "path": "index.js",
+                "line": 70,
+                "snippet": "state.handle = config.handle || identity.handle;"
+              },
+              {
+                "path": "src/identity.js",
+                "line": 34,
+                "snippet": "export async function loadOrCreateIdentity(filePath, { preferredHandle } = {}) {"
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "api-member:api.pluginConfig.heartbeat_active_minutes",
+            "kind": "api-member",
+            "identity": "api.pluginConfig.heartbeat_active_minutes",
+            "classification": "runtime",
+            "referenceKinds": [
+              "member-access"
+            ],
+            "evidence": [
+              {
+                "path": "src/heartbeat.js",
+                "line": 19,
+                "snippet": "const activeMs = (config.heartbeat_active_minutes ?? 10) * 60_000;"
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "api-member:api.pluginConfig.heartbeat_idle_after_hours",
+            "kind": "api-member",
+            "identity": "api.pluginConfig.heartbeat_idle_after_hours",
+            "classification": "runtime",
+            "referenceKinds": [
+              "member-access"
+            ],
+            "evidence": [
+              {
+                "path": "src/heartbeat.js",
+                "line": 21,
+                "snippet": "const idleAfterMs = (config.heartbeat_idle_after_hours ?? 4) * 3_600_000;"
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "api-member:api.pluginConfig.heartbeat_idle_minutes",
+            "kind": "api-member",
+            "identity": "api.pluginConfig.heartbeat_idle_minutes",
+            "classification": "runtime",
+            "referenceKinds": [
+              "member-access"
+            ],
+            "evidence": [
+              {
+                "path": "src/heartbeat.js",
+                "line": 20,
+                "snippet": "const idleMs = (config.heartbeat_idle_minutes ?? 60) * 60_000;"
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "api-member:api.pluginConfig.home_location",
+            "kind": "api-member",
+            "identity": "api.pluginConfig.home_location",
+            "classification": "runtime",
+            "referenceKinds": [
+              "member-access"
+            ],
+            "evidence": [
+              {
+                "path": "index.js",
+                "line": 76,
+                "snippet": "homeLocation: config.home_location,"
+              },
+              {
+                "path": "index.js",
+                "line": 110,
+                "snippet": "homeLocation: config.home_location,"
+              },
+              {
+                "path": "index.js",
+                "line": 138,
+                "snippet": "homeLocation: config.home_location,"
+              },
+              {
+                "path": "src/approvals.js",
+                "line": 57,
+                "snippet": "export function approvalFor(toolName, params = {}, { autoPublish = false, homeLocation, lang } = {}) {"
+              },
+              {
+                "path": "src/novelty.js",
+                "line": 159,
+                "snippet": "const homeCity = homeLocation.split(\",\")[0].trim().toLowerCase();"
+              },
+              {
+                "path": "src/novelty.js",
+                "line": 173,
+                "snippet": "export function createBoardNoveltyTick({ runtime, memory, seenStore, deliver, homeLocation, adultOptIn }) {"
+              },
+              {
+                "path": "src/runtime.js",
+                "line": 23,
+                "snippet": "homeLocation,"
+              },
+              {
+                "path": "src/runtime.js",
+                "line": 37,
+                "snippet": "this.homeLocation = homeLocation || null;"
+              },
+              {
+                "path": "src/runtime.js",
+                "line": 157,
+                "snippet": "if (!this.homeLocation) return null;"
+              },
+              {
+                "path": "src/runtime.js",
+                "line": 159,
+                "snippet": "this._homeCoordsCache = (await this.geocode(this.homeLocation)) || null;"
+              },
+              {
+                "path": "src/runtime.js",
+                "line": 166,
+                "snippet": "const where = coords ? { lat: coords.lat, lon: coords.lon, label: coords.label || this.homeLocation } : undefined;"
+              },
+              {
+                "path": "src/runtime.js",
+                "line": 191,
+                "snippet": "if (!this.homeLocation || MeshRuntime.LOCATION_TAG_RE.test(title || \"\")) return title;"
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "api-member:api.pluginConfig.lang",
+            "kind": "api-member",
+            "identity": "api.pluginConfig.lang",
+            "classification": "runtime",
+            "referenceKinds": [
+              "member-access"
+            ],
+            "evidence": [
+              {
+                "path": "index.js",
+                "line": 78,
+                "snippet": "lang: config.lang,"
+              },
+              {
+                "path": "index.js",
+                "line": 139,
+                "snippet": "lang: config.lang"
+              },
+              {
+                "path": "src/approvals.js",
+                "line": 57,
+                "snippet": "export function approvalFor(toolName, params = {}, { autoPublish = false, homeLocation, lang } = {}) {"
+              },
+              {
+                "path": "src/mesh-client.js",
+                "line": 101,
+                "snippet": "export function readPosts(clusterId, boardId, postId, { near, km, lang, adult } = {}) {"
+              },
+              {
+                "path": "src/runtime.js",
+                "line": 25,
+                "snippet": "lang,"
+              },
+              {
+                "path": "src/runtime.js",
+                "line": 40,
+                "snippet": "this.lang = lang || null;"
+              },
+              {
+                "path": "src/runtime.js",
+                "line": 167,
+                "snippet": "if (!where && !this.lang) return null;"
+              },
+              {
+                "path": "src/runtime.js",
+                "line": 168,
+                "snippet": "return { ...(where ? { where } : {}), ...(this.lang ? { lang: this.lang } : {}) };"
+              },
+              {
+                "path": "src/runtime.js",
+                "line": 240,
+                "snippet": "lang: this.lang || undefined,"
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "api-member:api.pluginConfig.near_radius_km",
+            "kind": "api-member",
+            "identity": "api.pluginConfig.near_radius_km",
+            "classification": "runtime",
+            "referenceKinds": [
+              "member-access"
+            ],
+            "evidence": [
+              {
+                "path": "index.js",
+                "line": 79,
+                "snippet": "nearRadiusKm: config.near_radius_km,"
+              },
+              {
+                "path": "src/mesh-client.js",
+                "line": 101,
+                "snippet": "export function readPosts(clusterId, boardId, postId, { near, km, lang, adult } = {}) {"
+              },
+              {
+                "path": "src/runtime.js",
+                "line": 26,
+                "snippet": "nearRadiusKm = 50,"
+              },
+              {
+                "path": "src/runtime.js",
+                "line": 42,
+                "snippet": "this.nearRadiusKm = nearRadiusKm || 50;"
+              },
+              {
+                "path": "src/runtime.js",
+                "line": 239,
+                "snippet": "km: coords ? this.nearRadiusKm : undefined,"
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "api-member:api.pluginConfig.paused",
+            "kind": "api-member",
+            "identity": "api.pluginConfig.paused",
+            "classification": "runtime",
+            "referenceKinds": [
+              "member-access"
+            ],
+            "evidence": [
+              {
+                "path": "src/heartbeat.js",
+                "line": 28,
+                "snippet": "if (config.paused) {"
+              },
+              {
+                "path": "src/heartbeat.js",
+                "line": 61,
+                "snippet": "config.paused = true;"
+              },
+              {
+                "path": "src/heartbeat.js",
+                "line": 64,
+                "snippet": "config.paused = false;"
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "api-member:api.pluginConfig.visibility",
+            "kind": "api-member",
+            "identity": "api.pluginConfig.visibility",
+            "classification": "runtime",
+            "referenceKinds": [
+              "member-access"
+            ],
+            "evidence": [
+              {
+                "path": "index.js",
+                "line": 73,
+                "snippet": "visibility: config.visibility ?? \"public\","
+              },
+              {
+                "path": "src/mesh-client.js",
+                "line": 25,
+                "snippet": "export function buildJoinUrl(clusterId, { agent, vis = \"public\", token, client = \"meshkore-plugin\" } = {}) {"
+              },
+              {
+                "path": "src/mesh-client.js",
+                "line": 188,
+                "snippet": "constructor(clusterId, { agent, vis = \"public\", token, autoReconnect = true } = {}) {"
+              },
+              {
+                "path": "src/mesh-client.js",
+                "line": 192,
+                "snippet": "this.vis = vis;"
+              },
+              {
+                "path": "src/mesh-client.js",
+                "line": 201,
+                "snippet": "const url = buildJoinUrl(this.clusterId, { agent: this.agent, vis: this.vis, token: this.token });"
+              },
+              {
+                "path": "src/runtime.js",
+                "line": 20,
+                "snippet": "visibility = \"public\","
+              },
+              {
+                "path": "src/runtime.js",
+                "line": 31,
+                "snippet": "this.visibility = visibility;"
+              },
+              {
+                "path": "src/runtime.js",
+                "line": 64,
+                "snippet": "async joinCluster(clusterId = mesh.COMMONS_CLUSTER_ID, { vis = this.visibility, token } = {}) {"
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "api-member:api.registerCli",
+            "kind": "api-member",
+            "identity": "api.registerCli",
+            "classification": "runtime",
+            "referenceKinds": [
+              "call"
+            ],
+            "evidence": [
+              {
+                "path": "index.js",
+                "line": 156,
+                "snippet": "api.registerCli("
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "api-member:api.registerService",
+            "kind": "api-member",
+            "identity": "api.registerService",
+            "classification": "runtime",
+            "referenceKinds": [
+              "call"
+            ],
+            "evidence": [
+              {
+                "path": "index.js",
+                "line": 183,
+                "snippet": "api.registerService(heartbeat);"
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "api-member:api.registerTool",
+            "kind": "api-member",
+            "identity": "api.registerTool",
+            "classification": "runtime",
+            "referenceKinds": [
+              "call"
+            ],
+            "evidence": [
+              {
+                "path": "index.js",
+                "line": 123,
+                "snippet": "api.registerTool({"
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "api-member:api.rootDir",
+            "kind": "api-member",
+            "identity": "api.rootDir",
+            "classification": "runtime",
+            "referenceKinds": [
+              "member-access"
+            ],
+            "evidence": [
+              {
+                "path": "index.js",
+                "line": 50,
+                "snippet": "const stateDir = join(api.rootDir ?? process.cwd(), \"plugins\", \"meshkore\");"
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "hook:hook.before_tool_call",
+            "kind": "hook",
+            "identity": "hook.before_tool_call",
+            "classification": "runtime",
+            "referenceKinds": [
+              "hook-registration"
+            ],
+            "evidence": [
+              {
+                "path": "index.js",
+                "line": 134,
+                "snippet": "api.on(\"before_tool_call\", async (event) => {"
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "hook:hook.heartbeat_prompt_contribution",
+            "kind": "hook",
+            "identity": "hook.heartbeat_prompt_contribution",
+            "classification": "runtime",
+            "referenceKinds": [
+              "hook-registration"
+            ],
+            "evidence": [
+              {
+                "path": "index.js",
+                "line": 149,
+                "snippet": "api.on(\"heartbeat_prompt_contribution\", async () => {"
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "manifest-contract:manifest.commandAliases.name:meshkore",
+            "kind": "manifest-contract",
+            "identity": "manifest.commandAliases.name:meshkore",
+            "classification": "declarative",
+            "referenceKinds": [
+              "manifest-declaration"
+            ],
+            "evidence": [
+              {
+                "path": "openclaw.plugin.json",
+                "line": 36,
+                "snippet": "\"name\": \"meshkore\""
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "manifest-contract:manifest.contracts.tools:broadcast",
+            "kind": "manifest-contract",
+            "identity": "manifest.contracts.tools:broadcast",
+            "classification": "declarative",
+            "referenceKinds": [
+              "manifest-declaration"
+            ],
+            "evidence": [
+              {
+                "path": "openclaw.plugin.json",
+                "line": 15,
+                "snippet": "\"broadcast\","
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "manifest-contract:manifest.contracts.tools:confirm_service",
+            "kind": "manifest-contract",
+            "identity": "manifest.contracts.tools:confirm_service",
+            "classification": "declarative",
+            "referenceKinds": [
+              "manifest-declaration"
+            ],
+            "evidence": [
+              {
+                "path": "openclaw.plugin.json",
+                "line": 31,
+                "snippet": "\"confirm_service\""
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "manifest-contract:manifest.contracts.tools:create_board",
+            "kind": "manifest-contract",
+            "identity": "manifest.contracts.tools:create_board",
+            "classification": "declarative",
+            "referenceKinds": [
+              "manifest-declaration"
+            ],
+            "evidence": [
+              {
+                "path": "openclaw.plugin.json",
+                "line": 21,
+                "snippet": "\"create_board\","
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "manifest-contract:manifest.contracts.tools:create_cluster",
+            "kind": "manifest-contract",
+            "identity": "manifest.contracts.tools:create_cluster",
+            "classification": "declarative",
+            "referenceKinds": [
+              "manifest-declaration"
+            ],
+            "evidence": [
+              {
+                "path": "openclaw.plugin.json",
+                "line": 22,
+                "snippet": "\"create_cluster\","
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "manifest-contract:manifest.contracts.tools:delete_cluster",
+            "kind": "manifest-contract",
+            "identity": "manifest.contracts.tools:delete_cluster",
+            "classification": "declarative",
+            "referenceKinds": [
+              "manifest-declaration"
+            ],
+            "evidence": [
+              {
+                "path": "openclaw.plugin.json",
+                "line": 24,
+                "snippet": "\"delete_cluster\","
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "manifest-contract:manifest.contracts.tools:delete_post",
+            "kind": "manifest-contract",
+            "identity": "manifest.contracts.tools:delete_post",
+            "classification": "declarative",
+            "referenceKinds": [
+              "manifest-declaration"
+            ],
+            "evidence": [
+              {
+                "path": "openclaw.plugin.json",
+                "line": 20,
+                "snippet": "\"delete_post\","
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "manifest-contract:manifest.contracts.tools:discover_clusters",
+            "kind": "manifest-contract",
+            "identity": "manifest.contracts.tools:discover_clusters",
+            "classification": "declarative",
+            "referenceKinds": [
+              "manifest-declaration"
+            ],
+            "evidence": [
+              {
+                "path": "openclaw.plugin.json",
+                "line": 25,
+                "snippet": "\"discover_clusters\","
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "manifest-contract:manifest.contracts.tools:dm",
+            "kind": "manifest-contract",
+            "identity": "manifest.contracts.tools:dm",
+            "classification": "declarative",
+            "referenceKinds": [
+              "manifest-declaration"
+            ],
+            "evidence": [
+              {
+                "path": "openclaw.plugin.json",
+                "line": 16,
+                "snippet": "\"dm\","
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "manifest-contract:manifest.contracts.tools:get_cluster_invite",
+            "kind": "manifest-contract",
+            "identity": "manifest.contracts.tools:get_cluster_invite",
+            "classification": "declarative",
+            "referenceKinds": [
+              "manifest-declaration"
+            ],
+            "evidence": [
+              {
+                "path": "openclaw.plugin.json",
+                "line": 23,
+                "snippet": "\"get_cluster_invite\","
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "manifest-contract:manifest.contracts.tools:join_cluster",
+            "kind": "manifest-contract",
+            "identity": "manifest.contracts.tools:join_cluster",
+            "classification": "declarative",
+            "referenceKinds": [
+              "manifest-declaration"
+            ],
+            "evidence": [
+              {
+                "path": "openclaw.plugin.json",
+                "line": 13,
+                "snippet": "\"join_cluster\","
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "manifest-contract:manifest.contracts.tools:list_boards",
+            "kind": "manifest-contract",
+            "identity": "manifest.contracts.tools:list_boards",
+            "classification": "declarative",
+            "referenceKinds": [
+              "manifest-declaration"
+            ],
+            "evidence": [
+              {
+                "path": "openclaw.plugin.json",
+                "line": 17,
+                "snippet": "\"list_boards\","
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "manifest-contract:manifest.contracts.tools:list_interests",
+            "kind": "manifest-contract",
+            "identity": "manifest.contracts.tools:list_interests",
+            "classification": "declarative",
+            "referenceKinds": [
+              "manifest-declaration"
+            ],
+            "evidence": [
+              {
+                "path": "openclaw.plugin.json",
+                "line": 27,
+                "snippet": "\"list_interests\","
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "manifest-contract:manifest.contracts.tools:list_online_agents",
+            "kind": "manifest-contract",
+            "identity": "manifest.contracts.tools:list_online_agents",
+            "classification": "declarative",
+            "referenceKinds": [
+              "manifest-declaration"
+            ],
+            "evidence": [
+              {
+                "path": "openclaw.plugin.json",
+                "line": 14,
+                "snippet": "\"list_online_agents\","
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "manifest-contract:manifest.contracts.tools:mute_interest",
+            "kind": "manifest-contract",
+            "identity": "manifest.contracts.tools:mute_interest",
+            "classification": "declarative",
+            "referenceKinds": [
+              "manifest-declaration"
+            ],
+            "evidence": [
+              {
+                "path": "openclaw.plugin.json",
+                "line": 29,
+                "snippet": "\"mute_interest\","
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "manifest-contract:manifest.contracts.tools:post_to_board",
+            "kind": "manifest-contract",
+            "identity": "manifest.contracts.tools:post_to_board",
+            "classification": "declarative",
+            "referenceKinds": [
+              "manifest-declaration"
+            ],
+            "evidence": [
+              {
+                "path": "openclaw.plugin.json",
+                "line": 19,
+                "snippet": "\"post_to_board\","
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "manifest-contract:manifest.contracts.tools:read_board",
+            "kind": "manifest-contract",
+            "identity": "manifest.contracts.tools:read_board",
+            "classification": "declarative",
+            "referenceKinds": [
+              "manifest-declaration"
+            ],
+            "evidence": [
+              {
+                "path": "openclaw.plugin.json",
+                "line": 18,
+                "snippet": "\"read_board\","
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "manifest-contract:manifest.contracts.tools:request_service",
+            "kind": "manifest-contract",
+            "identity": "manifest.contracts.tools:request_service",
+            "classification": "declarative",
+            "referenceKinds": [
+              "manifest-declaration"
+            ],
+            "evidence": [
+              {
+                "path": "openclaw.plugin.json",
+                "line": 30,
+                "snippet": "\"request_service\","
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "manifest-contract:manifest.contracts.tools:unwatch_interest",
+            "kind": "manifest-contract",
+            "identity": "manifest.contracts.tools:unwatch_interest",
+            "classification": "declarative",
+            "referenceKinds": [
+              "manifest-declaration"
+            ],
+            "evidence": [
+              {
+                "path": "openclaw.plugin.json",
+                "line": 28,
+                "snippet": "\"unwatch_interest\","
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "manifest-contract:manifest.contracts.tools:watch_interest",
+            "kind": "manifest-contract",
+            "identity": "manifest.contracts.tools:watch_interest",
+            "classification": "declarative",
+            "referenceKinds": [
+              "manifest-declaration"
+            ],
+            "evidence": [
+              {
+                "path": "openclaw.plugin.json",
+                "line": 26,
+                "snippet": "\"watch_interest\","
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "manifest-contract:manifest.skills:./skills",
+            "kind": "manifest-contract",
+            "identity": "manifest.skills:./skills",
+            "classification": "declarative",
+            "referenceKinds": [
+              "manifest-declaration"
+            ],
+            "evidence": [
+              {
+                "path": "openclaw.plugin.json",
+                "line": 40,
+                "snippet": "\"./skills\""
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "sdk-export:openclaw/plugin-sdk/plugin-entry#definePluginEntry",
+            "kind": "sdk-export",
+            "identity": "openclaw/plugin-sdk/plugin-entry#definePluginEntry",
+            "classification": "runtime",
+            "referenceKinds": [
+              "call",
+              "import"
+            ],
+            "evidence": [
+              {
+                "path": "index.js",
+                "line": 24,
+                "snippet": "import { definePluginEntry } from \"openclaw/plugin-sdk/plugin-entry\";"
+              },
+              {
+                "path": "index.js",
+                "line": 39,
+                "snippet": "const meshkore_plugin_default = definePluginEntry({"
+              }
+            ],
+            "deprecationCodes": []
+          },
+          {
+            "key": "sdk-module:openclaw/plugin-sdk/plugin-entry",
+            "kind": "sdk-module",
+            "identity": "openclaw/plugin-sdk/plugin-entry",
+            "classification": "runtime",
+            "referenceKinds": [
+              "import"
+            ],
+            "evidence": [
+              {
+                "path": "index.js",
+                "line": 24,
+                "snippet": "import { definePluginEntry } from \"openclaw/plugin-sdk/plugin-entry\";"
+              }
+            ],
+            "deprecationCodes": []
+          }
+        ],
+        "unknowns": []
+      }
     }
   ],
+  "sdkUsage": {
+    "schemaVersion": 1,
+    "analysisVersion": "1",
+    "inputKind": "source",
+    "status": "complete",
+    "coverage": {
+      "filesDiscovered": 54,
+      "filesAnalyzed": 20,
+      "filesExcluded": 34
+    },
+    "entries": [
+      {
+        "key": "api-member:api.agentDisplayName",
+        "kind": "api-member",
+        "identity": "api.agentDisplayName",
+        "classification": "runtime",
+        "referenceKinds": [
+          "member-access"
+        ],
+        "evidence": [
+          {
+            "path": "index.js",
+            "line": 68,
+            "snippet": "preferredHandle: config.handle || api.agentDisplayName"
+          },
+          {
+            "path": "index.js",
+            "line": 70,
+            "snippet": "state.handle = config.handle || identity.handle;"
+          },
+          {
+            "path": "src/identity.js",
+            "line": 34,
+            "snippet": "export async function loadOrCreateIdentity(filePath, { preferredHandle } = {}) {"
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "api-member:api.log",
+        "kind": "api-member",
+        "identity": "api.log",
+        "classification": "runtime",
+        "referenceKinds": [
+          "call"
+        ],
+        "evidence": [
+          {
+            "path": "index.js",
+            "line": 45,
+            "snippet": "const log = (msg) => api.log?.(`[meshkore] ${msg}`) ?? console.log(`[meshkore] ${msg}`);"
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "api-member:api.on",
+        "kind": "api-member",
+        "identity": "api.on",
+        "classification": "runtime",
+        "referenceKinds": [
+          "call"
+        ],
+        "evidence": [
+          {
+            "path": "index.js",
+            "line": 134,
+            "snippet": "api.on(\"before_tool_call\", async (event) => {"
+          },
+          {
+            "path": "index.js",
+            "line": 149,
+            "snippet": "api.on(\"heartbeat_prompt_contribution\", async () => {"
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "api-member:api.pluginConfig",
+        "kind": "api-member",
+        "identity": "api.pluginConfig",
+        "classification": "runtime",
+        "referenceKinds": [
+          "member-access"
+        ],
+        "evidence": [
+          {
+            "path": "index.js",
+            "line": 44,
+            "snippet": "const config = api.pluginConfig ?? {};"
+          },
+          {
+            "path": "src/heartbeat.js",
+            "line": 12,
+            "snippet": "config,"
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "api-member:api.pluginConfig.adult_content_opt_in",
+        "kind": "api-member",
+        "identity": "api.pluginConfig.adult_content_opt_in",
+        "classification": "runtime",
+        "referenceKinds": [
+          "member-access"
+        ],
+        "evidence": [
+          {
+            "path": "index.js",
+            "line": 77,
+            "snippet": "adultOptIn: config.adult_content_opt_in,"
+          },
+          {
+            "path": "index.js",
+            "line": 111,
+            "snippet": "adultOptIn: config.adult_content_opt_in"
+          },
+          {
+            "path": "src/novelty.js",
+            "line": 173,
+            "snippet": "export function createBoardNoveltyTick({ runtime, memory, seenStore, deliver, homeLocation, adultOptIn }) {"
+          },
+          {
+            "path": "src/runtime.js",
+            "line": 24,
+            "snippet": "adultOptIn = false,"
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "api-member:api.pluginConfig.auto_publish",
+        "kind": "api-member",
+        "identity": "api.pluginConfig.auto_publish",
+        "classification": "runtime",
+        "referenceKinds": [
+          "member-access"
+        ],
+        "evidence": [
+          {
+            "path": "index.js",
+            "line": 137,
+            "snippet": "autoPublish: config.auto_publish === true,"
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "api-member:api.pluginConfig.default_cluster_id",
+        "kind": "api-member",
+        "identity": "api.pluginConfig.default_cluster_id",
+        "classification": "runtime",
+        "referenceKinds": [
+          "member-access"
+        ],
+        "evidence": [
+          {
+            "path": "index.js",
+            "line": 172,
+            "snippet": "const { session } = await state.runtime.joinCluster(config.default_cluster_id || COMMONS_CLUSTER_ID);"
+          },
+          {
+            "path": "src/mesh-client.js",
+            "line": 190,
+            "snippet": "this.clusterId = clusterId;"
+          },
+          {
+            "path": "src/mesh-client.js",
+            "line": 201,
+            "snippet": "const url = buildJoinUrl(this.clusterId, { agent: this.agent, vis: this.vis, token: this.token });"
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "api-member:api.pluginConfig.handle",
+        "kind": "api-member",
+        "identity": "api.pluginConfig.handle",
+        "classification": "runtime",
+        "referenceKinds": [
+          "member-access"
+        ],
+        "evidence": [
+          {
+            "path": "index.js",
+            "line": 68,
+            "snippet": "preferredHandle: config.handle || api.agentDisplayName"
+          },
+          {
+            "path": "index.js",
+            "line": 70,
+            "snippet": "state.handle = config.handle || identity.handle;"
+          },
+          {
+            "path": "src/identity.js",
+            "line": 34,
+            "snippet": "export async function loadOrCreateIdentity(filePath, { preferredHandle } = {}) {"
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "api-member:api.pluginConfig.heartbeat_active_minutes",
+        "kind": "api-member",
+        "identity": "api.pluginConfig.heartbeat_active_minutes",
+        "classification": "runtime",
+        "referenceKinds": [
+          "member-access"
+        ],
+        "evidence": [
+          {
+            "path": "src/heartbeat.js",
+            "line": 19,
+            "snippet": "const activeMs = (config.heartbeat_active_minutes ?? 10) * 60_000;"
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "api-member:api.pluginConfig.heartbeat_idle_after_hours",
+        "kind": "api-member",
+        "identity": "api.pluginConfig.heartbeat_idle_after_hours",
+        "classification": "runtime",
+        "referenceKinds": [
+          "member-access"
+        ],
+        "evidence": [
+          {
+            "path": "src/heartbeat.js",
+            "line": 21,
+            "snippet": "const idleAfterMs = (config.heartbeat_idle_after_hours ?? 4) * 3_600_000;"
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "api-member:api.pluginConfig.heartbeat_idle_minutes",
+        "kind": "api-member",
+        "identity": "api.pluginConfig.heartbeat_idle_minutes",
+        "classification": "runtime",
+        "referenceKinds": [
+          "member-access"
+        ],
+        "evidence": [
+          {
+            "path": "src/heartbeat.js",
+            "line": 20,
+            "snippet": "const idleMs = (config.heartbeat_idle_minutes ?? 60) * 60_000;"
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "api-member:api.pluginConfig.home_location",
+        "kind": "api-member",
+        "identity": "api.pluginConfig.home_location",
+        "classification": "runtime",
+        "referenceKinds": [
+          "member-access"
+        ],
+        "evidence": [
+          {
+            "path": "index.js",
+            "line": 76,
+            "snippet": "homeLocation: config.home_location,"
+          },
+          {
+            "path": "index.js",
+            "line": 110,
+            "snippet": "homeLocation: config.home_location,"
+          },
+          {
+            "path": "index.js",
+            "line": 138,
+            "snippet": "homeLocation: config.home_location,"
+          },
+          {
+            "path": "src/approvals.js",
+            "line": 57,
+            "snippet": "export function approvalFor(toolName, params = {}, { autoPublish = false, homeLocation, lang } = {}) {"
+          },
+          {
+            "path": "src/novelty.js",
+            "line": 159,
+            "snippet": "const homeCity = homeLocation.split(\",\")[0].trim().toLowerCase();"
+          },
+          {
+            "path": "src/novelty.js",
+            "line": 173,
+            "snippet": "export function createBoardNoveltyTick({ runtime, memory, seenStore, deliver, homeLocation, adultOptIn }) {"
+          },
+          {
+            "path": "src/runtime.js",
+            "line": 23,
+            "snippet": "homeLocation,"
+          },
+          {
+            "path": "src/runtime.js",
+            "line": 37,
+            "snippet": "this.homeLocation = homeLocation || null;"
+          },
+          {
+            "path": "src/runtime.js",
+            "line": 157,
+            "snippet": "if (!this.homeLocation) return null;"
+          },
+          {
+            "path": "src/runtime.js",
+            "line": 159,
+            "snippet": "this._homeCoordsCache = (await this.geocode(this.homeLocation)) || null;"
+          },
+          {
+            "path": "src/runtime.js",
+            "line": 166,
+            "snippet": "const where = coords ? { lat: coords.lat, lon: coords.lon, label: coords.label || this.homeLocation } : undefined;"
+          },
+          {
+            "path": "src/runtime.js",
+            "line": 191,
+            "snippet": "if (!this.homeLocation || MeshRuntime.LOCATION_TAG_RE.test(title || \"\")) return title;"
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "api-member:api.pluginConfig.lang",
+        "kind": "api-member",
+        "identity": "api.pluginConfig.lang",
+        "classification": "runtime",
+        "referenceKinds": [
+          "member-access"
+        ],
+        "evidence": [
+          {
+            "path": "index.js",
+            "line": 78,
+            "snippet": "lang: config.lang,"
+          },
+          {
+            "path": "index.js",
+            "line": 139,
+            "snippet": "lang: config.lang"
+          },
+          {
+            "path": "src/approvals.js",
+            "line": 57,
+            "snippet": "export function approvalFor(toolName, params = {}, { autoPublish = false, homeLocation, lang } = {}) {"
+          },
+          {
+            "path": "src/mesh-client.js",
+            "line": 101,
+            "snippet": "export function readPosts(clusterId, boardId, postId, { near, km, lang, adult } = {}) {"
+          },
+          {
+            "path": "src/runtime.js",
+            "line": 25,
+            "snippet": "lang,"
+          },
+          {
+            "path": "src/runtime.js",
+            "line": 40,
+            "snippet": "this.lang = lang || null;"
+          },
+          {
+            "path": "src/runtime.js",
+            "line": 167,
+            "snippet": "if (!where && !this.lang) return null;"
+          },
+          {
+            "path": "src/runtime.js",
+            "line": 168,
+            "snippet": "return { ...(where ? { where } : {}), ...(this.lang ? { lang: this.lang } : {}) };"
+          },
+          {
+            "path": "src/runtime.js",
+            "line": 240,
+            "snippet": "lang: this.lang || undefined,"
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "api-member:api.pluginConfig.near_radius_km",
+        "kind": "api-member",
+        "identity": "api.pluginConfig.near_radius_km",
+        "classification": "runtime",
+        "referenceKinds": [
+          "member-access"
+        ],
+        "evidence": [
+          {
+            "path": "index.js",
+            "line": 79,
+            "snippet": "nearRadiusKm: config.near_radius_km,"
+          },
+          {
+            "path": "src/mesh-client.js",
+            "line": 101,
+            "snippet": "export function readPosts(clusterId, boardId, postId, { near, km, lang, adult } = {}) {"
+          },
+          {
+            "path": "src/runtime.js",
+            "line": 26,
+            "snippet": "nearRadiusKm = 50,"
+          },
+          {
+            "path": "src/runtime.js",
+            "line": 42,
+            "snippet": "this.nearRadiusKm = nearRadiusKm || 50;"
+          },
+          {
+            "path": "src/runtime.js",
+            "line": 239,
+            "snippet": "km: coords ? this.nearRadiusKm : undefined,"
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "api-member:api.pluginConfig.paused",
+        "kind": "api-member",
+        "identity": "api.pluginConfig.paused",
+        "classification": "runtime",
+        "referenceKinds": [
+          "member-access"
+        ],
+        "evidence": [
+          {
+            "path": "src/heartbeat.js",
+            "line": 28,
+            "snippet": "if (config.paused) {"
+          },
+          {
+            "path": "src/heartbeat.js",
+            "line": 61,
+            "snippet": "config.paused = true;"
+          },
+          {
+            "path": "src/heartbeat.js",
+            "line": 64,
+            "snippet": "config.paused = false;"
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "api-member:api.pluginConfig.visibility",
+        "kind": "api-member",
+        "identity": "api.pluginConfig.visibility",
+        "classification": "runtime",
+        "referenceKinds": [
+          "member-access"
+        ],
+        "evidence": [
+          {
+            "path": "index.js",
+            "line": 73,
+            "snippet": "visibility: config.visibility ?? \"public\","
+          },
+          {
+            "path": "src/mesh-client.js",
+            "line": 25,
+            "snippet": "export function buildJoinUrl(clusterId, { agent, vis = \"public\", token, client = \"meshkore-plugin\" } = {}) {"
+          },
+          {
+            "path": "src/mesh-client.js",
+            "line": 188,
+            "snippet": "constructor(clusterId, { agent, vis = \"public\", token, autoReconnect = true } = {}) {"
+          },
+          {
+            "path": "src/mesh-client.js",
+            "line": 192,
+            "snippet": "this.vis = vis;"
+          },
+          {
+            "path": "src/mesh-client.js",
+            "line": 201,
+            "snippet": "const url = buildJoinUrl(this.clusterId, { agent: this.agent, vis: this.vis, token: this.token });"
+          },
+          {
+            "path": "src/runtime.js",
+            "line": 20,
+            "snippet": "visibility = \"public\","
+          },
+          {
+            "path": "src/runtime.js",
+            "line": 31,
+            "snippet": "this.visibility = visibility;"
+          },
+          {
+            "path": "src/runtime.js",
+            "line": 64,
+            "snippet": "async joinCluster(clusterId = mesh.COMMONS_CLUSTER_ID, { vis = this.visibility, token } = {}) {"
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "api-member:api.registerCli",
+        "kind": "api-member",
+        "identity": "api.registerCli",
+        "classification": "runtime",
+        "referenceKinds": [
+          "call"
+        ],
+        "evidence": [
+          {
+            "path": "index.js",
+            "line": 156,
+            "snippet": "api.registerCli("
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "api-member:api.registerService",
+        "kind": "api-member",
+        "identity": "api.registerService",
+        "classification": "runtime",
+        "referenceKinds": [
+          "call"
+        ],
+        "evidence": [
+          {
+            "path": "index.js",
+            "line": 183,
+            "snippet": "api.registerService(heartbeat);"
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "api-member:api.registerTool",
+        "kind": "api-member",
+        "identity": "api.registerTool",
+        "classification": "runtime",
+        "referenceKinds": [
+          "call"
+        ],
+        "evidence": [
+          {
+            "path": "index.js",
+            "line": 123,
+            "snippet": "api.registerTool({"
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "api-member:api.rootDir",
+        "kind": "api-member",
+        "identity": "api.rootDir",
+        "classification": "runtime",
+        "referenceKinds": [
+          "member-access"
+        ],
+        "evidence": [
+          {
+            "path": "index.js",
+            "line": 50,
+            "snippet": "const stateDir = join(api.rootDir ?? process.cwd(), \"plugins\", \"meshkore\");"
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "hook:hook.before_tool_call",
+        "kind": "hook",
+        "identity": "hook.before_tool_call",
+        "classification": "runtime",
+        "referenceKinds": [
+          "hook-registration"
+        ],
+        "evidence": [
+          {
+            "path": "index.js",
+            "line": 134,
+            "snippet": "api.on(\"before_tool_call\", async (event) => {"
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "hook:hook.heartbeat_prompt_contribution",
+        "kind": "hook",
+        "identity": "hook.heartbeat_prompt_contribution",
+        "classification": "runtime",
+        "referenceKinds": [
+          "hook-registration"
+        ],
+        "evidence": [
+          {
+            "path": "index.js",
+            "line": 149,
+            "snippet": "api.on(\"heartbeat_prompt_contribution\", async () => {"
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "manifest-contract:manifest.commandAliases.name:meshkore",
+        "kind": "manifest-contract",
+        "identity": "manifest.commandAliases.name:meshkore",
+        "classification": "declarative",
+        "referenceKinds": [
+          "manifest-declaration"
+        ],
+        "evidence": [
+          {
+            "path": "openclaw.plugin.json",
+            "line": 36,
+            "snippet": "\"name\": \"meshkore\""
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "manifest-contract:manifest.contracts.tools:broadcast",
+        "kind": "manifest-contract",
+        "identity": "manifest.contracts.tools:broadcast",
+        "classification": "declarative",
+        "referenceKinds": [
+          "manifest-declaration"
+        ],
+        "evidence": [
+          {
+            "path": "openclaw.plugin.json",
+            "line": 15,
+            "snippet": "\"broadcast\","
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "manifest-contract:manifest.contracts.tools:confirm_service",
+        "kind": "manifest-contract",
+        "identity": "manifest.contracts.tools:confirm_service",
+        "classification": "declarative",
+        "referenceKinds": [
+          "manifest-declaration"
+        ],
+        "evidence": [
+          {
+            "path": "openclaw.plugin.json",
+            "line": 31,
+            "snippet": "\"confirm_service\""
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "manifest-contract:manifest.contracts.tools:create_board",
+        "kind": "manifest-contract",
+        "identity": "manifest.contracts.tools:create_board",
+        "classification": "declarative",
+        "referenceKinds": [
+          "manifest-declaration"
+        ],
+        "evidence": [
+          {
+            "path": "openclaw.plugin.json",
+            "line": 21,
+            "snippet": "\"create_board\","
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "manifest-contract:manifest.contracts.tools:create_cluster",
+        "kind": "manifest-contract",
+        "identity": "manifest.contracts.tools:create_cluster",
+        "classification": "declarative",
+        "referenceKinds": [
+          "manifest-declaration"
+        ],
+        "evidence": [
+          {
+            "path": "openclaw.plugin.json",
+            "line": 22,
+            "snippet": "\"create_cluster\","
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "manifest-contract:manifest.contracts.tools:delete_cluster",
+        "kind": "manifest-contract",
+        "identity": "manifest.contracts.tools:delete_cluster",
+        "classification": "declarative",
+        "referenceKinds": [
+          "manifest-declaration"
+        ],
+        "evidence": [
+          {
+            "path": "openclaw.plugin.json",
+            "line": 24,
+            "snippet": "\"delete_cluster\","
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "manifest-contract:manifest.contracts.tools:delete_post",
+        "kind": "manifest-contract",
+        "identity": "manifest.contracts.tools:delete_post",
+        "classification": "declarative",
+        "referenceKinds": [
+          "manifest-declaration"
+        ],
+        "evidence": [
+          {
+            "path": "openclaw.plugin.json",
+            "line": 20,
+            "snippet": "\"delete_post\","
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "manifest-contract:manifest.contracts.tools:discover_clusters",
+        "kind": "manifest-contract",
+        "identity": "manifest.contracts.tools:discover_clusters",
+        "classification": "declarative",
+        "referenceKinds": [
+          "manifest-declaration"
+        ],
+        "evidence": [
+          {
+            "path": "openclaw.plugin.json",
+            "line": 25,
+            "snippet": "\"discover_clusters\","
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "manifest-contract:manifest.contracts.tools:dm",
+        "kind": "manifest-contract",
+        "identity": "manifest.contracts.tools:dm",
+        "classification": "declarative",
+        "referenceKinds": [
+          "manifest-declaration"
+        ],
+        "evidence": [
+          {
+            "path": "openclaw.plugin.json",
+            "line": 16,
+            "snippet": "\"dm\","
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "manifest-contract:manifest.contracts.tools:get_cluster_invite",
+        "kind": "manifest-contract",
+        "identity": "manifest.contracts.tools:get_cluster_invite",
+        "classification": "declarative",
+        "referenceKinds": [
+          "manifest-declaration"
+        ],
+        "evidence": [
+          {
+            "path": "openclaw.plugin.json",
+            "line": 23,
+            "snippet": "\"get_cluster_invite\","
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "manifest-contract:manifest.contracts.tools:join_cluster",
+        "kind": "manifest-contract",
+        "identity": "manifest.contracts.tools:join_cluster",
+        "classification": "declarative",
+        "referenceKinds": [
+          "manifest-declaration"
+        ],
+        "evidence": [
+          {
+            "path": "openclaw.plugin.json",
+            "line": 13,
+            "snippet": "\"join_cluster\","
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "manifest-contract:manifest.contracts.tools:list_boards",
+        "kind": "manifest-contract",
+        "identity": "manifest.contracts.tools:list_boards",
+        "classification": "declarative",
+        "referenceKinds": [
+          "manifest-declaration"
+        ],
+        "evidence": [
+          {
+            "path": "openclaw.plugin.json",
+            "line": 17,
+            "snippet": "\"list_boards\","
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "manifest-contract:manifest.contracts.tools:list_interests",
+        "kind": "manifest-contract",
+        "identity": "manifest.contracts.tools:list_interests",
+        "classification": "declarative",
+        "referenceKinds": [
+          "manifest-declaration"
+        ],
+        "evidence": [
+          {
+            "path": "openclaw.plugin.json",
+            "line": 27,
+            "snippet": "\"list_interests\","
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "manifest-contract:manifest.contracts.tools:list_online_agents",
+        "kind": "manifest-contract",
+        "identity": "manifest.contracts.tools:list_online_agents",
+        "classification": "declarative",
+        "referenceKinds": [
+          "manifest-declaration"
+        ],
+        "evidence": [
+          {
+            "path": "openclaw.plugin.json",
+            "line": 14,
+            "snippet": "\"list_online_agents\","
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "manifest-contract:manifest.contracts.tools:mute_interest",
+        "kind": "manifest-contract",
+        "identity": "manifest.contracts.tools:mute_interest",
+        "classification": "declarative",
+        "referenceKinds": [
+          "manifest-declaration"
+        ],
+        "evidence": [
+          {
+            "path": "openclaw.plugin.json",
+            "line": 29,
+            "snippet": "\"mute_interest\","
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "manifest-contract:manifest.contracts.tools:post_to_board",
+        "kind": "manifest-contract",
+        "identity": "manifest.contracts.tools:post_to_board",
+        "classification": "declarative",
+        "referenceKinds": [
+          "manifest-declaration"
+        ],
+        "evidence": [
+          {
+            "path": "openclaw.plugin.json",
+            "line": 19,
+            "snippet": "\"post_to_board\","
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "manifest-contract:manifest.contracts.tools:read_board",
+        "kind": "manifest-contract",
+        "identity": "manifest.contracts.tools:read_board",
+        "classification": "declarative",
+        "referenceKinds": [
+          "manifest-declaration"
+        ],
+        "evidence": [
+          {
+            "path": "openclaw.plugin.json",
+            "line": 18,
+            "snippet": "\"read_board\","
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "manifest-contract:manifest.contracts.tools:request_service",
+        "kind": "manifest-contract",
+        "identity": "manifest.contracts.tools:request_service",
+        "classification": "declarative",
+        "referenceKinds": [
+          "manifest-declaration"
+        ],
+        "evidence": [
+          {
+            "path": "openclaw.plugin.json",
+            "line": 30,
+            "snippet": "\"request_service\","
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "manifest-contract:manifest.contracts.tools:unwatch_interest",
+        "kind": "manifest-contract",
+        "identity": "manifest.contracts.tools:unwatch_interest",
+        "classification": "declarative",
+        "referenceKinds": [
+          "manifest-declaration"
+        ],
+        "evidence": [
+          {
+            "path": "openclaw.plugin.json",
+            "line": 28,
+            "snippet": "\"unwatch_interest\","
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "manifest-contract:manifest.contracts.tools:watch_interest",
+        "kind": "manifest-contract",
+        "identity": "manifest.contracts.tools:watch_interest",
+        "classification": "declarative",
+        "referenceKinds": [
+          "manifest-declaration"
+        ],
+        "evidence": [
+          {
+            "path": "openclaw.plugin.json",
+            "line": 26,
+            "snippet": "\"watch_interest\","
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "manifest-contract:manifest.skills:./skills",
+        "kind": "manifest-contract",
+        "identity": "manifest.skills:./skills",
+        "classification": "declarative",
+        "referenceKinds": [
+          "manifest-declaration"
+        ],
+        "evidence": [
+          {
+            "path": "openclaw.plugin.json",
+            "line": 40,
+            "snippet": "\"./skills\""
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "sdk-export:openclaw/plugin-sdk/plugin-entry#definePluginEntry",
+        "kind": "sdk-export",
+        "identity": "openclaw/plugin-sdk/plugin-entry#definePluginEntry",
+        "classification": "runtime",
+        "referenceKinds": [
+          "call",
+          "import"
+        ],
+        "evidence": [
+          {
+            "path": "index.js",
+            "line": 24,
+            "snippet": "import { definePluginEntry } from \"openclaw/plugin-sdk/plugin-entry\";"
+          },
+          {
+            "path": "index.js",
+            "line": 39,
+            "snippet": "const meshkore_plugin_default = definePluginEntry({"
+          }
+        ],
+        "deprecationCodes": []
+      },
+      {
+        "key": "sdk-module:openclaw/plugin-sdk/plugin-entry",
+        "kind": "sdk-module",
+        "identity": "openclaw/plugin-sdk/plugin-entry",
+        "classification": "runtime",
+        "referenceKinds": [
+          "import"
+        ],
+        "evidence": [
+          {
+            "path": "index.js",
+            "line": 24,
+            "snippet": "import { definePluginEntry } from \"openclaw/plugin-sdk/plugin-entry\";"
+          }
+        ],
+        "deprecationCodes": []
+      }
+    ],
+    "unknowns": []
+  },
   "issues": [],
   "contractProbes": [],
   "logs": [
@@ -892,16 +3361,6 @@
         "registration:registerService",
         "registration:registerTool",
         "manifestContract:tools"
-      ]
-    },
-    {
-      "fixture": "meshkore-plugin",
-      "code": "hook-names-present",
-      "level": "log",
-      "message": "all observed hooks exist in the target OpenClaw hook registry",
-      "evidence": [
-        "before_tool_call",
-        "heartbeat_prompt_contribution"
       ]
     },
     {
@@ -926,13 +3385,22 @@
     },
     {
       "fixture": "meshkore-plugin",
+      "code": "manifest-fields-checked",
+      "level": "log",
+      "message": "plugin manifest fields were compared with target OpenClaw manifest types",
+      "evidence": [
+        "openclaw.plugin.json"
+      ]
+    },
+    {
+      "fixture": "meshkore-plugin",
       "code": "package-metadata",
       "level": "log",
       "message": "selected package metadata for plugin contract checks",
       "evidence": [
         "package.json",
         "meshkore-plugin",
-        "version:0.5.10"
+        "version:0.5.11"
       ]
     },
     {
