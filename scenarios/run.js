@@ -17,7 +17,8 @@
  * Requires a RUNNING gateway (`openclaw gateway run`, see
  * ~/Documents/Prj/asimovia/openclaw/scripts/run-openclaw.sh) with this plugin
  * linked, `tools.alsoAllow: ["group:plugins"]` set if your profile is
- * restrictive (see this plugin's README), and AIMLAPI configured as the
+ * restrictive (see this plugin's README), and a DeepSeek model (DeepSeek
+ * direct — MeshKore's general LLM since 2026-11-03) configured as the
  * default model.
  */
 

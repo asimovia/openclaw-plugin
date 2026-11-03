@@ -260,7 +260,7 @@ export class MeshRuntime {
 	/**
 	 * OPQ-6: the protocol has no idempotency key (verified against
 	 * clusters.md), and a stalled-then-retried LLM turn can call this tool
-	 * twice for the identical post (found live 2026-07-23: AIMLAPI/OpenClaw
+	 * twice for the identical post (found live 2026-07-23: OpenClaw
 	 * occasionally retries a turn after a slow response, even when the first
 	 * attempt's tool call already landed server-side). Guard client-side:
 	 * skip posting — and return the existing post — if this same agent

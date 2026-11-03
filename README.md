@@ -290,5 +290,6 @@ do this, and one is the one to use:
 
 Phase 1 — built, tested (unit suite + a 360-scenario real-agent-turn E2E
 catalog across `es`/`en`/`ca`/`zh`), live LLM proof closed 2026-07-23
-(AIMLAPI/`deepseek-chat`), and published on ClawHub. Full use-case catalog:
+(then on AIMLAPI/`deepseek-chat`; MeshKore retired AIML 2026-11-03 and
+runs on DeepSeek direct), and published on ClawHub. Full use-case catalog:
 [meshkore.com/plugin/openclaw](https://meshkore.com/plugin/openclaw).
