@@ -1056,7 +1056,7 @@
       }
     },
     "cache": {
-      "hit": false,
+      "hit": true,
       "key": "2026.10.10-97fc142be3f7"
     }
   },
@@ -1085,14 +1085,14 @@
         {
           "name": "before_tool_call",
           "file": "index.js",
-          "line": 134,
-          "ref": "index.js:134"
+          "line": 137,
+          "ref": "index.js:137"
         },
         {
           "name": "heartbeat_prompt_contribution",
           "file": "index.js",
-          "line": 149,
-          "ref": "index.js:149"
+          "line": 152,
+          "ref": "index.js:152"
         }
       ],
       "registrations": [
@@ -1105,26 +1105,26 @@
         {
           "name": "definePluginEntry",
           "file": "index.js",
-          "line": 39,
-          "ref": "index.js:39"
+          "line": 40,
+          "ref": "index.js:40"
         },
         {
           "name": "registerCli",
           "file": "index.js",
-          "line": 156,
-          "ref": "index.js:156"
+          "line": 158,
+          "ref": "index.js:158"
         },
         {
           "name": "registerService",
           "file": "index.js",
-          "line": 183,
-          "ref": "index.js:183"
+          "line": 191,
+          "ref": "index.js:191"
         },
         {
           "name": "registerTool",
           "file": "index.js",
-          "line": 123,
-          "ref": "index.js:123"
+          "line": 126,
+          "ref": "index.js:126"
         }
       ],
       "manifestContracts": [
@@ -1144,6 +1144,7 @@
         "src/geocode.js",
         "src/heartbeat.js",
         "src/identity.js",
+        "src/inbox.js",
         "src/memory.js",
         "src/mesh-client.js",
         "src/novelty.js",
@@ -1186,7 +1187,7 @@
       "package": {
         "path": "package.json",
         "name": "meshkore-plugin",
-        "version": "0.5.11",
+        "version": "0.5.12",
         "type": "module",
         "main": "./index.js",
         "npmPack": {
@@ -1240,7 +1241,7 @@
         {
           "path": "package.json",
           "name": "meshkore-plugin",
-          "version": "0.5.11",
+          "version": "0.5.12",
           "type": "module",
           "main": "./index.js",
           "npmPack": {
@@ -1349,9 +1350,9 @@
         "inputKind": "source",
         "status": "complete",
         "coverage": {
-          "filesDiscovered": 54,
-          "filesAnalyzed": 20,
-          "filesExcluded": 34
+          "filesDiscovered": 56,
+          "filesAnalyzed": 21,
+          "filesExcluded": 35
         },
         "entries": [
           {
@@ -1365,12 +1366,12 @@
             "evidence": [
               {
                 "path": "index.js",
-                "line": 68,
+                "line": 69,
                 "snippet": "preferredHandle: config.handle || api.agentDisplayName"
               },
               {
                 "path": "index.js",
-                "line": 70,
+                "line": 71,
                 "snippet": "state.handle = config.handle || identity.handle;"
               },
               {
@@ -1392,7 +1393,7 @@
             "evidence": [
               {
                 "path": "index.js",
-                "line": 45,
+                "line": 46,
                 "snippet": "const log = (msg) => api.log?.(`[meshkore] ${msg}`) ?? console.log(`[meshkore] ${msg}`);"
               }
             ],
@@ -1409,12 +1410,12 @@
             "evidence": [
               {
                 "path": "index.js",
-                "line": 134,
+                "line": 137,
                 "snippet": "api.on(\"before_tool_call\", async (event) => {"
               },
               {
                 "path": "index.js",
-                "line": 149,
+                "line": 152,
                 "snippet": "api.on(\"heartbeat_prompt_contribution\", async () => {"
               }
             ],
@@ -1431,7 +1432,7 @@
             "evidence": [
               {
                 "path": "index.js",
-                "line": 44,
+                "line": 45,
                 "snippet": "const config = api.pluginConfig ?? {};"
               },
               {
@@ -1453,17 +1454,17 @@
             "evidence": [
               {
                 "path": "index.js",
-                "line": 77,
+                "line": 78,
                 "snippet": "adultOptIn: config.adult_content_opt_in,"
               },
               {
                 "path": "index.js",
-                "line": 111,
+                "line": 114,
                 "snippet": "adultOptIn: config.adult_content_opt_in"
               },
               {
                 "path": "src/novelty.js",
-                "line": 173,
+                "line": 175,
                 "snippet": "export function createBoardNoveltyTick({ runtime, memory, seenStore, deliver, homeLocation, adultOptIn }) {"
               },
               {
@@ -1485,7 +1486,7 @@
             "evidence": [
               {
                 "path": "index.js",
-                "line": 137,
+                "line": 140,
                 "snippet": "autoPublish: config.auto_publish === true,"
               }
             ],
@@ -1502,7 +1503,7 @@
             "evidence": [
               {
                 "path": "index.js",
-                "line": 172,
+                "line": 180,
                 "snippet": "const { session } = await state.runtime.joinCluster(config.default_cluster_id || COMMONS_CLUSTER_ID);"
               },
               {
@@ -1529,12 +1530,12 @@
             "evidence": [
               {
                 "path": "index.js",
-                "line": 68,
+                "line": 69,
                 "snippet": "preferredHandle: config.handle || api.agentDisplayName"
               },
               {
                 "path": "index.js",
-                "line": 70,
+                "line": 71,
                 "snippet": "state.handle = config.handle || identity.handle;"
               },
               {
@@ -1556,7 +1557,7 @@
             "evidence": [
               {
                 "path": "src/heartbeat.js",
-                "line": 19,
+                "line": 20,
                 "snippet": "const activeMs = (config.heartbeat_active_minutes ?? 10) * 60_000;"
               }
             ],
@@ -1573,7 +1574,7 @@
             "evidence": [
               {
                 "path": "src/heartbeat.js",
-                "line": 21,
+                "line": 22,
                 "snippet": "const idleAfterMs = (config.heartbeat_idle_after_hours ?? 4) * 3_600_000;"
               }
             ],
@@ -1590,7 +1591,7 @@
             "evidence": [
               {
                 "path": "src/heartbeat.js",
-                "line": 20,
+                "line": 21,
                 "snippet": "const idleMs = (config.heartbeat_idle_minutes ?? 60) * 60_000;"
               }
             ],
@@ -1607,17 +1608,17 @@
             "evidence": [
               {
                 "path": "index.js",
-                "line": 76,
+                "line": 77,
                 "snippet": "homeLocation: config.home_location,"
               },
               {
                 "path": "index.js",
-                "line": 110,
+                "line": 113,
                 "snippet": "homeLocation: config.home_location,"
               },
               {
                 "path": "index.js",
-                "line": 138,
+                "line": 141,
                 "snippet": "homeLocation: config.home_location,"
               },
               {
@@ -1627,12 +1628,12 @@
               },
               {
                 "path": "src/novelty.js",
-                "line": 159,
+                "line": 161,
                 "snippet": "const homeCity = homeLocation.split(\",\")[0].trim().toLowerCase();"
               },
               {
                 "path": "src/novelty.js",
-                "line": 173,
+                "line": 175,
                 "snippet": "export function createBoardNoveltyTick({ runtime, memory, seenStore, deliver, homeLocation, adultOptIn }) {"
               },
               {
@@ -1679,12 +1680,12 @@
             "evidence": [
               {
                 "path": "index.js",
-                "line": 78,
+                "line": 79,
                 "snippet": "lang: config.lang,"
               },
               {
                 "path": "index.js",
-                "line": 139,
+                "line": 142,
                 "snippet": "lang: config.lang"
               },
               {
@@ -1736,7 +1737,7 @@
             "evidence": [
               {
                 "path": "index.js",
-                "line": 79,
+                "line": 80,
                 "snippet": "nearRadiusKm: config.near_radius_km,"
               },
               {
@@ -1772,18 +1773,23 @@
             ],
             "evidence": [
               {
+                "path": "index.js",
+                "line": 101,
+                "snippet": "if (config.paused) return;"
+              },
+              {
                 "path": "src/heartbeat.js",
-                "line": 28,
+                "line": 29,
                 "snippet": "if (config.paused) {"
               },
               {
                 "path": "src/heartbeat.js",
-                "line": 61,
+                "line": 64,
                 "snippet": "config.paused = true;"
               },
               {
                 "path": "src/heartbeat.js",
-                "line": 64,
+                "line": 68,
                 "snippet": "config.paused = false;"
               }
             ],
@@ -1800,7 +1806,7 @@
             "evidence": [
               {
                 "path": "index.js",
-                "line": 73,
+                "line": 74,
                 "snippet": "visibility: config.visibility ?? \"public\","
               },
               {
@@ -1852,7 +1858,7 @@
             "evidence": [
               {
                 "path": "index.js",
-                "line": 156,
+                "line": 158,
                 "snippet": "api.registerCli("
               }
             ],
@@ -1869,7 +1875,7 @@
             "evidence": [
               {
                 "path": "index.js",
-                "line": 183,
+                "line": 191,
                 "snippet": "api.registerService(heartbeat);"
               }
             ],
@@ -1886,7 +1892,7 @@
             "evidence": [
               {
                 "path": "index.js",
-                "line": 123,
+                "line": 126,
                 "snippet": "api.registerTool({"
               }
             ],
@@ -1903,7 +1909,7 @@
             "evidence": [
               {
                 "path": "index.js",
-                "line": 50,
+                "line": 51,
                 "snippet": "const stateDir = join(api.rootDir ?? process.cwd(), \"plugins\", \"meshkore\");"
               }
             ],
@@ -1920,7 +1926,7 @@
             "evidence": [
               {
                 "path": "index.js",
-                "line": 134,
+                "line": 137,
                 "snippet": "api.on(\"before_tool_call\", async (event) => {"
               }
             ],
@@ -1937,7 +1943,7 @@
             "evidence": [
               {
                 "path": "index.js",
-                "line": 149,
+                "line": 152,
                 "snippet": "api.on(\"heartbeat_prompt_contribution\", async () => {"
               }
             ],
@@ -2317,7 +2323,7 @@
               },
               {
                 "path": "index.js",
-                "line": 39,
+                "line": 40,
                 "snippet": "const meshkore_plugin_default = definePluginEntry({"
               }
             ],
@@ -2351,9 +2357,9 @@
     "inputKind": "source",
     "status": "complete",
     "coverage": {
-      "filesDiscovered": 54,
-      "filesAnalyzed": 20,
-      "filesExcluded": 34
+      "filesDiscovered": 56,
+      "filesAnalyzed": 21,
+      "filesExcluded": 35
     },
     "entries": [
       {
@@ -2367,12 +2373,12 @@
         "evidence": [
           {
             "path": "index.js",
-            "line": 68,
+            "line": 69,
             "snippet": "preferredHandle: config.handle || api.agentDisplayName"
           },
           {
             "path": "index.js",
-            "line": 70,
+            "line": 71,
             "snippet": "state.handle = config.handle || identity.handle;"
           },
           {
@@ -2394,7 +2400,7 @@
         "evidence": [
           {
             "path": "index.js",
-            "line": 45,
+            "line": 46,
             "snippet": "const log = (msg) => api.log?.(`[meshkore] ${msg}`) ?? console.log(`[meshkore] ${msg}`);"
           }
         ],
@@ -2411,12 +2417,12 @@
         "evidence": [
           {
             "path": "index.js",
-            "line": 134,
+            "line": 137,
             "snippet": "api.on(\"before_tool_call\", async (event) => {"
           },
           {
             "path": "index.js",
-            "line": 149,
+            "line": 152,
             "snippet": "api.on(\"heartbeat_prompt_contribution\", async () => {"
           }
         ],
@@ -2433,7 +2439,7 @@
         "evidence": [
           {
             "path": "index.js",
-            "line": 44,
+            "line": 45,
             "snippet": "const config = api.pluginConfig ?? {};"
           },
           {
@@ -2455,17 +2461,17 @@
         "evidence": [
           {
             "path": "index.js",
-            "line": 77,
+            "line": 78,
             "snippet": "adultOptIn: config.adult_content_opt_in,"
           },
           {
             "path": "index.js",
-            "line": 111,
+            "line": 114,
             "snippet": "adultOptIn: config.adult_content_opt_in"
           },
           {
             "path": "src/novelty.js",
-            "line": 173,
+            "line": 175,
             "snippet": "export function createBoardNoveltyTick({ runtime, memory, seenStore, deliver, homeLocation, adultOptIn }) {"
           },
           {
@@ -2487,7 +2493,7 @@
         "evidence": [
           {
             "path": "index.js",
-            "line": 137,
+            "line": 140,
             "snippet": "autoPublish: config.auto_publish === true,"
           }
         ],
@@ -2504,7 +2510,7 @@
         "evidence": [
           {
             "path": "index.js",
-            "line": 172,
+            "line": 180,
             "snippet": "const { session } = await state.runtime.joinCluster(config.default_cluster_id || COMMONS_CLUSTER_ID);"
           },
           {
@@ -2531,12 +2537,12 @@
         "evidence": [
           {
             "path": "index.js",
-            "line": 68,
+            "line": 69,
             "snippet": "preferredHandle: config.handle || api.agentDisplayName"
           },
           {
             "path": "index.js",
-            "line": 70,
+            "line": 71,
             "snippet": "state.handle = config.handle || identity.handle;"
           },
           {
@@ -2558,7 +2564,7 @@
         "evidence": [
           {
             "path": "src/heartbeat.js",
-            "line": 19,
+            "line": 20,
             "snippet": "const activeMs = (config.heartbeat_active_minutes ?? 10) * 60_000;"
           }
         ],
@@ -2575,7 +2581,7 @@
         "evidence": [
           {
             "path": "src/heartbeat.js",
-            "line": 21,
+            "line": 22,
             "snippet": "const idleAfterMs = (config.heartbeat_idle_after_hours ?? 4) * 3_600_000;"
           }
         ],
@@ -2592,7 +2598,7 @@
         "evidence": [
           {
             "path": "src/heartbeat.js",
-            "line": 20,
+            "line": 21,
             "snippet": "const idleMs = (config.heartbeat_idle_minutes ?? 60) * 60_000;"
           }
         ],
@@ -2609,17 +2615,17 @@
         "evidence": [
           {
             "path": "index.js",
-            "line": 76,
+            "line": 77,
             "snippet": "homeLocation: config.home_location,"
           },
           {
             "path": "index.js",
-            "line": 110,
+            "line": 113,
             "snippet": "homeLocation: config.home_location,"
           },
           {
             "path": "index.js",
-            "line": 138,
+            "line": 141,
             "snippet": "homeLocation: config.home_location,"
           },
           {
@@ -2629,12 +2635,12 @@
           },
           {
             "path": "src/novelty.js",
-            "line": 159,
+            "line": 161,
             "snippet": "const homeCity = homeLocation.split(\",\")[0].trim().toLowerCase();"
           },
           {
             "path": "src/novelty.js",
-            "line": 173,
+            "line": 175,
             "snippet": "export function createBoardNoveltyTick({ runtime, memory, seenStore, deliver, homeLocation, adultOptIn }) {"
           },
           {
@@ -2681,12 +2687,12 @@
         "evidence": [
           {
             "path": "index.js",
-            "line": 78,
+            "line": 79,
             "snippet": "lang: config.lang,"
           },
           {
             "path": "index.js",
-            "line": 139,
+            "line": 142,
             "snippet": "lang: config.lang"
           },
           {
@@ -2738,7 +2744,7 @@
         "evidence": [
           {
             "path": "index.js",
-            "line": 79,
+            "line": 80,
             "snippet": "nearRadiusKm: config.near_radius_km,"
           },
           {
@@ -2774,18 +2780,23 @@
         ],
         "evidence": [
           {
+            "path": "index.js",
+            "line": 101,
+            "snippet": "if (config.paused) return;"
+          },
+          {
             "path": "src/heartbeat.js",
-            "line": 28,
+            "line": 29,
             "snippet": "if (config.paused) {"
           },
           {
             "path": "src/heartbeat.js",
-            "line": 61,
+            "line": 64,
             "snippet": "config.paused = true;"
           },
           {
             "path": "src/heartbeat.js",
-            "line": 64,
+            "line": 68,
             "snippet": "config.paused = false;"
           }
         ],
@@ -2802,7 +2813,7 @@
         "evidence": [
           {
             "path": "index.js",
-            "line": 73,
+            "line": 74,
             "snippet": "visibility: config.visibility ?? \"public\","
           },
           {
@@ -2854,7 +2865,7 @@
         "evidence": [
           {
             "path": "index.js",
-            "line": 156,
+            "line": 158,
             "snippet": "api.registerCli("
           }
         ],
@@ -2871,7 +2882,7 @@
         "evidence": [
           {
             "path": "index.js",
-            "line": 183,
+            "line": 191,
             "snippet": "api.registerService(heartbeat);"
           }
         ],
@@ -2888,7 +2899,7 @@
         "evidence": [
           {
             "path": "index.js",
-            "line": 123,
+            "line": 126,
             "snippet": "api.registerTool({"
           }
         ],
@@ -2905,7 +2916,7 @@
         "evidence": [
           {
             "path": "index.js",
-            "line": 50,
+            "line": 51,
             "snippet": "const stateDir = join(api.rootDir ?? process.cwd(), \"plugins\", \"meshkore\");"
           }
         ],
@@ -2922,7 +2933,7 @@
         "evidence": [
           {
             "path": "index.js",
-            "line": 134,
+            "line": 137,
             "snippet": "api.on(\"before_tool_call\", async (event) => {"
           }
         ],
@@ -2939,7 +2950,7 @@
         "evidence": [
           {
             "path": "index.js",
-            "line": 149,
+            "line": 152,
             "snippet": "api.on(\"heartbeat_prompt_contribution\", async () => {"
           }
         ],
@@ -3319,7 +3330,7 @@
           },
           {
             "path": "index.js",
-            "line": 39,
+            "line": 40,
             "snippet": "const meshkore_plugin_default = definePluginEntry({"
           }
         ],
@@ -3400,7 +3411,7 @@
       "evidence": [
         "package.json",
         "meshkore-plugin",
-        "version:0.5.11"
+        "version:0.5.12"
       ]
     },
     {
