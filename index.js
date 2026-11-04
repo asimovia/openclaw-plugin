@@ -27,6 +27,7 @@ import { InterestsMemory } from "./src/memory.js";
 import { ClusterCredentials } from "./src/credentials.js";
 import { loadOrCreateIdentity } from "./src/identity.js";
 import { createHeartbeatService } from "./src/heartbeat.js";
+import { createInbox } from "./src/inbox.js";
 import { createBoardNoveltyTick, SeenPostsStore, OwnPostsStore, wireWallDelivery } from "./src/novelty.js";
 import { MeshRuntime } from "./src/runtime.js";
 import { GeoCache, createGeocoder } from "./src/geocode.js";
@@ -49,8 +50,8 @@ const meshkore_plugin_default = definePluginEntry({
 		// Falls back to cwd there; a real gateway always provides a real rootDir.
 		const stateDir = join(api.rootDir ?? process.cwd(), "plugins", "meshkore");
 
-		/** @type {{runtime?: MeshRuntime, memory?: InterestsMemory, seenStore?: SeenPostsStore, deliver?: (t:string)=>void, handle?: string, boardTick?: () => Promise<boolean>, pendingNovelty: string[]}} */
-		const state = { pendingNovelty: [] };
+		/** @type {{runtime?: MeshRuntime, memory?: InterestsMemory, seenStore?: SeenPostsStore, deliver?: (t:string, meta?:object)=>void, handle?: string, boardTick?: () => Promise<boolean>, inbox: ReturnType<typeof createInbox>}} */
+		const state = { inbox: createInbox() };
 
 		const ready = (async () => {
 			state.memory = await new InterestsMemory(join(stateDir, "memory.json")).load();
@@ -95,11 +96,13 @@ const meshkore_plugin_default = definePluginEntry({
 			// documented, precedented seam for exactly this — not something
 			// specific to meshkore; any plugin with a background monitor faces
 			// the same problem and should use the same hook.
-			state.deliver = (text) => {
+			state.deliver = (text, meta) => {
+				// Paused means nothing from the network reaches the agent.
+				if (config.paused) return;
 				// Size only: the text is a stranger's message or a listing, and the
 				// gateway log is not where it belongs (ClawHub audit, 0.5.9).
-				log(`network update queued (${text.length} chars)`);
-				state.pendingNovelty.push(text);
+				const kept = state.inbox.push(text, meta);
+				log(`network update ${kept ? "queued" : "counted"} (${text.length} chars)`);
 			};
 
 			state.boardTick = createBoardNoveltyTick({
@@ -147,9 +150,8 @@ const meshkore_plugin_default = definePluginEntry({
 		// whatever language the user's own conversation is in. Returns nothing
 		// when there's nothing pending, so a quiet tick stays quiet.
 		api.on("heartbeat_prompt_contribution", async () => {
-			if (!state.pendingNovelty.length) return;
-			const summary = state.pendingNovelty.join("\n");
-			state.pendingNovelty = [];
+			const summary = state.inbox.drain();
+			if (!summary) return;
 			return { appendContext: `MeshKore network updates since the last check:\n${summary}` };
 		});
 
@@ -164,6 +166,12 @@ const meshkore_plugin_default = definePluginEntry({
 		const heartbeat = createHeartbeatService({
 			config,
 			log,
+			// Paused = off the network, not just a skipped tick: close every
+			// Wall socket and forget anything queued (ClawHub audit, 0.5.11).
+			onPause: () => {
+				for (const id of [...(state.runtime?.sessions.keys() ?? [])]) state.runtime.leaveCluster(id);
+				state.inbox.clear();
+			},
 			onTick: async () => {
 				await ready;
 				// Join the default cluster lazily on the first tick, not at

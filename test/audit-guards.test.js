@@ -95,3 +95,16 @@ test("guard 0.5.7 — README discloses every outbound host the code contacts", (
 		assert.match(readme, label, `README does not disclose ${host}`);
 	}
 });
+
+test("guard 0.5.11 — network updates reach the model only through the bounded inbox", () => {
+	const index = read("index.js");
+	assert.doesNotMatch(index, /pendingNovelty/, "unbounded novelty array is back");
+	assert.match(index, /state\.inbox\.drain\(\)/);
+	assert.match(index, /state\.inbox\.push\(/);
+});
+
+test("guard 0.5.11 — pausing disconnects, it does not only skip the tick", () => {
+	assert.match(read("src/heartbeat.js"), /onPause\(\)/);
+	assert.match(read("index.js"), /onPause:[\s\S]{0,300}leaveCluster/);
+	assert.match(read("openclaw.plugin.json"), /"paused"[\s\S]{0,300}disconnect/i);
+});

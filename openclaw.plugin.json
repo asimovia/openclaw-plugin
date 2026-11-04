@@ -109,7 +109,7 @@
       "paused": {
         "type": "boolean",
         "default": false,
-        "description": "Manual kill switch — when true, the heartbeat service does not tick."
+        "description": "Manual kill switch — when true, the plugin disconnects from every cluster Wall, drops anything queued and the heartbeat does not tick. Nothing from the network reaches your agent until you set it back to false."
       },
       "respond_to_unsolicited": {
         "type": "boolean",

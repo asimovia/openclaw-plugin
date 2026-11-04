@@ -265,3 +265,12 @@ test("createBoardNoveltyTick — an adult-charter board never delivers without a
 	assert.equal(await tick(), false);
 	assert.equal(delivered.length, 0);
 });
+
+test("wireWallDelivery — tags sender and broadcast so the inbox can cap them", () => {
+	const session = fakeSession();
+	const metas = [];
+	wireWallDelivery(session, { deliver: (_t, m) => metas.push(m), selfHandle: "me" });
+	session.emit("message", { from: "bob", payload: "hi all" });
+	session.emit("message", { from: "carol", to: "me", payload: "psst" });
+	assert.deepEqual(metas, [{ sender: "bob", broadcast: true }, { sender: "carol", broadcast: false }]);
+});

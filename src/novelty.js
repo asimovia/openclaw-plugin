@@ -134,7 +134,9 @@ export function wireWallDelivery(session, { deliver, selfHandle, isOwnPost }) {
 		} else {
 			line = `[MeshKore] ${frame.from} (broadcast${scope}): ${text}`;
 		}
-		deliver(line);
+		// The sender is passed on so the inbox can cap it per sender; a
+		// broadcast is counted there, never quoted (see inbox.js).
+		deliver(line, { sender: frame.from, broadcast: !worthReplying && !isDm });
 	});
 }
 

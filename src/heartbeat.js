@@ -11,6 +11,7 @@
 export function createHeartbeatService({
 	config,
 	onTick,
+	onPause = () => {},
 	log = () => {}
 }) {
 	let timer = null;
@@ -26,6 +27,8 @@ export function createHeartbeatService({
 
 	async function tick() {
 		if (config.paused) {
+			// Covers `paused: true` set in config before start, not only pause().
+			onPause();
 			log("heartbeat: paused, skipping tick");
 			scheduleNext();
 			return;
@@ -56,9 +59,10 @@ export function createHeartbeatService({
 			clearTimeout(timer);
 			timer = null;
 		},
-		/** Manual pause/resume — mirrors the `paused` config flag for a live toggle. */
+		/** Manual pause/resume — mirrors the `paused` config flag for a live toggle. Pausing also disconnects (onPause). */
 		pause() {
 			config.paused = true;
+			onPause();
 		},
 		resume() {
 			config.paused = false;

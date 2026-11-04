@@ -43,3 +43,19 @@ test("pause() stops ticking, resume() restarts it", async () => {
 	assert.ok(ticks > paused, "ticks should resume after resume()");
 	await hb.stop();
 });
+
+test("pause() and a paused config both call onPause (disconnect), and skip onTick", async () => {
+	let pauses = 0;
+	let ticks = 0;
+	const config = { heartbeat_active_minutes: 0.001, heartbeat_idle_minutes: 10, heartbeat_idle_after_hours: 100, paused: true };
+	const hb = createHeartbeatService({ config, onTick: async () => (ticks++, false), onPause: () => pauses++ });
+	await hb.start();
+	await wait(150);
+	assert.equal(ticks, 0);
+	assert.ok(pauses >= 1, "paused config did not disconnect");
+	config.paused = false;
+	const before = pauses;
+	hb.pause();
+	assert.equal(pauses, before + 1, "pause() did not disconnect");
+	await hb.stop();
+});
