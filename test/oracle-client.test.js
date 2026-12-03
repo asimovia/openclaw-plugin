@@ -189,7 +189,7 @@ test("contactAgent — resolves a top-level `endpoint` field, not just nested ag
 			return {
 				ok: true,
 				status: 200,
-				text: async () => JSON.stringify({ agents: [{ agent_id: "roomrover", endpoint: "https://roomrover.rjj.workers.dev" }] })
+				text: async () => JSON.stringify({ agents: [{ agent_id: "roomrover", endpoint: "https://roomrover.example.workers.dev" }] })
 			};
 		}
 		if (url.endsWith("/.well-known/agent.json")) return { ok: false, status: 404, text: async () => "" };
@@ -200,7 +200,7 @@ test("contactAgent — resolves a top-level `endpoint` field, not just nested ag
 		clearAgentCardCache();
 		const r = await contactAgent({ agentId: "roomrover" });
 		assert.equal(r.ok, true);
-		assert.equal(skillUrl, "https://roomrover.rjj.workers.dev/v1/search");
+		assert.equal(skillUrl, "https://roomrover.example.workers.dev/v1/search");
 	} finally {
 		restore();
 	}
